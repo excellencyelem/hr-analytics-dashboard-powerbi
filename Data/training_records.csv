@@ -1,0 +1,732 @@
+TrainingID,EmployeeID,Course,AssignedDate,DueDate,CompletionDate,Status,Score,HoursSpent,Overdue
+1,1001,Onboarding,2018-04-03,2018-05-03,,Not Started,,0.0,Yes
+2,1001,Compliance & Ethics,2018-03-20,2018-05-19,,In Progress,,0.9,Yes
+3,1001,Technical Skills,2018-05-12,2018-08-10,,Not Started,,0.0,Yes
+4,1002,Onboarding,2020-07-25,2020-08-24,2020-07-28,Completed,84.0,4.0,No
+5,1002,Compliance & Ethics,2020-06-19,2020-08-18,2020-07-30,Completed,87.0,3.0,No
+6,1002,Leadership Essentials,2020-08-26,2020-11-24,2020-10-21,Completed,86.0,8.0,No
+7,1003,Onboarding,2020-07-25,2020-08-24,,Not Started,,0.0,Yes
+8,1003,Compliance & Ethics,2020-08-08,2020-10-07,2020-10-14,Completed,74.0,3.0,No
+9,1003,Customer Service Excellence,2020-09-07,2020-11-06,2020-11-19,Completed,88.0,6.0,No
+10,1004,Onboarding,2019-01-28,2019-02-27,2019-02-07,Completed,66.0,4.0,No
+11,1004,Compliance & Ethics,2019-01-24,2019-03-25,,Not Started,,0.0,Yes
+12,1004,Customer Service Excellence,2019-05-17,2019-07-16,2019-06-10,Completed,80.0,6.0,No
+13,1005,Onboarding,2020-10-14,2020-11-13,2020-12-06,Completed,97.0,4.0,No
+14,1005,Compliance & Ethics,2020-10-23,2020-12-22,2020-12-05,Completed,91.0,3.0,No
+15,1006,Onboarding,2020-06-10,2020-07-10,2020-08-02,Completed,88.0,4.0,No
+16,1006,Compliance & Ethics,2020-07-13,2020-09-11,2020-09-12,Completed,94.0,3.0,No
+17,1006,Customer Service Excellence,2020-09-22,2020-11-21,2020-10-02,Completed,86.0,6.0,No
+18,1007,Onboarding,2018-11-11,2018-12-11,2018-12-29,Completed,90.0,4.0,No
+19,1007,Compliance & Ethics,2018-10-19,2018-12-18,2018-10-26,Completed,84.0,3.0,No
+20,1007,Leadership Essentials,2018-12-09,2019-03-09,2019-01-25,Completed,81.0,8.0,No
+21,1007,Customer Service Excellence,2019-01-19,2019-03-20,2019-03-11,Completed,83.0,6.0,No
+22,1008,Onboarding,2017-05-22,2017-06-21,2017-06-29,Completed,73.0,4.0,No
+23,1008,Compliance & Ethics,2017-05-14,2017-07-13,2017-06-05,Completed,86.0,3.0,No
+24,1008,Customer Service Excellence,2017-11-08,2018-01-07,2017-11-11,Completed,86.0,6.0,No
+25,1009,Onboarding,2019-05-08,2019-06-07,2019-05-15,Completed,87.0,4.0,No
+26,1009,Compliance & Ethics,2019-05-07,2019-07-06,2019-06-18,Completed,81.0,3.0,No
+27,1009,Technical Skills,2019-10-18,2020-01-16,2019-12-23,Completed,94.0,12.0,No
+28,1010,Onboarding,2019-05-26,2019-06-25,2019-07-16,Completed,89.0,4.0,No
+29,1010,Compliance & Ethics,2019-05-09,2019-07-08,,In Progress,,1.5,Yes
+30,1010,Technical Skills,2019-06-02,2019-08-31,2019-07-17,Completed,89.0,12.0,No
+31,1011,Onboarding,2018-07-11,2018-08-10,,Not Started,,0.0,Yes
+32,1011,Compliance & Ethics,2018-06-10,2018-08-09,2018-08-14,Completed,89.0,3.0,No
+33,1012,Onboarding,2017-05-29,2017-06-28,,In Progress,,0.9,Yes
+34,1012,Compliance & Ethics,2017-06-06,2017-08-05,2017-07-09,Completed,62.0,3.0,No
+35,1012,Technical Skills,2017-11-15,2018-02-13,,In Progress,,5.0,No
+36,1013,Onboarding,2019-07-19,2019-08-18,2019-08-18,Completed,83.0,4.0,No
+37,1013,Compliance & Ethics,2019-07-18,2019-09-16,2019-09-07,Completed,90.0,3.0,No
+38,1013,Technical Skills,2019-11-11,2020-02-09,2020-02-10,Completed,88.0,12.0,No
+39,1014,Onboarding,2017-11-06,2017-12-06,2017-11-24,Completed,87.0,4.0,No
+40,1014,Compliance & Ethics,2017-09-27,2017-11-26,2017-11-21,Completed,75.0,3.0,No
+41,1015,Onboarding,2020-10-06,2020-11-05,2020-11-28,Completed,80.0,4.0,No
+42,1015,Compliance & Ethics,2020-09-30,2020-11-29,2020-12-20,Completed,60.0,3.0,No
+43,1015,Technical Skills,2020-12-08,2021-03-08,,In Progress,,4.6,No
+44,1016,Onboarding,2017-03-22,2017-04-21,2017-04-03,Completed,93.0,4.0,No
+45,1016,Compliance & Ethics,2017-04-25,2017-06-24,2017-06-14,Completed,84.0,3.0,No
+46,1016,Technical Skills,2017-09-25,2017-12-24,2017-10-20,Completed,81.0,12.0,No
+47,1017,Onboarding,2017-04-14,2017-05-14,2017-06-02,Completed,78.0,4.0,No
+48,1017,Compliance & Ethics,2017-04-10,2017-06-09,2017-06-20,Completed,82.0,3.0,No
+49,1017,Leadership Essentials,2017-06-02,2017-08-31,,In Progress,,1.9,Yes
+50,1017,Technical Skills,2017-05-12,2017-08-10,2017-07-02,Completed,88.0,12.0,No
+51,1018,Onboarding,2019-12-11,2020-01-10,,In Progress,,2.2,Yes
+52,1018,Compliance & Ethics,2019-11-19,2020-01-18,,In Progress,,1.5,Yes
+53,1019,Onboarding,2017-11-29,2017-12-29,2017-12-19,Completed,68.0,4.0,No
+54,1019,Compliance & Ethics,2017-11-23,2018-01-22,2017-11-30,Completed,70.0,3.0,No
+55,1019,Leadership Essentials,2018-05-07,2018-08-05,2018-08-01,Completed,82.0,8.0,No
+56,1019,Customer Service Excellence,2018-01-14,2018-03-15,2018-03-06,Completed,72.0,6.0,No
+57,1020,Onboarding,2017-03-27,2017-04-26,2017-05-18,Completed,84.0,4.0,No
+58,1020,Compliance & Ethics,2017-04-09,2017-06-08,2017-06-03,Completed,84.0,3.0,No
+59,1020,Leadership Essentials,2017-06-29,2017-09-27,2017-09-18,Completed,67.0,8.0,No
+60,1020,Technical Skills,2017-09-10,2017-12-09,,In Progress,,7.2,Yes
+61,1021,Onboarding,2018-07-31,2018-08-30,2018-09-18,Completed,87.0,4.0,No
+62,1021,Compliance & Ethics,2018-08-18,2018-10-17,2018-09-03,Completed,86.0,3.0,No
+63,1021,Technical Skills,2018-10-08,2019-01-06,2018-11-08,Completed,91.0,12.0,No
+64,1022,Onboarding,2020-02-22,2020-03-23,2020-03-25,Completed,70.0,4.0,No
+65,1022,Compliance & Ethics,2020-01-14,2020-03-14,,In Progress,,0.6,Yes
+66,1022,Customer Service Excellence,2020-04-26,2020-06-25,,Not Started,,0.0,Yes
+67,1023,Onboarding,2017-04-29,2017-05-29,2017-06-04,Completed,78.0,4.0,No
+68,1023,Compliance & Ethics,2017-05-22,2017-07-21,2017-06-13,Completed,84.0,3.0,No
+69,1023,Customer Service Excellence,2017-07-19,2017-09-17,,In Progress,,4.1,Yes
+70,1024,Onboarding,2017-05-22,2017-06-21,2017-05-25,Completed,74.0,4.0,No
+71,1024,Compliance & Ethics,2017-05-23,2017-07-22,2017-06-07,Completed,83.0,3.0,No
+72,1024,Customer Service Excellence,2017-07-11,2017-09-09,2017-09-17,Completed,68.0,6.0,No
+73,1025,Onboarding,2019-08-13,2019-09-12,2019-09-26,Completed,84.0,4.0,No
+74,1025,Compliance & Ethics,2019-08-27,2019-10-26,2019-11-10,Completed,70.0,3.0,No
+75,1026,Onboarding,2020-08-23,2020-09-22,2020-09-28,Completed,74.0,4.0,No
+76,1026,Compliance & Ethics,2020-08-26,2020-10-25,2020-10-22,Completed,86.0,3.0,No
+77,1027,Onboarding,2018-03-06,2018-04-05,2018-04-19,Completed,77.0,4.0,No
+78,1027,Compliance & Ethics,2018-02-18,2018-04-19,2018-05-03,Completed,75.0,3.0,No
+79,1027,Customer Service Excellence,2018-03-10,2018-05-09,2018-05-06,Completed,72.0,6.0,No
+80,1028,Onboarding,2017-05-14,2017-06-13,2017-07-02,Completed,82.0,4.0,No
+81,1028,Compliance & Ethics,2017-05-22,2017-07-21,2017-08-14,Completed,84.0,3.0,No
+82,1028,Leadership Essentials,2017-09-12,2017-12-11,2017-10-27,Completed,72.0,8.0,No
+83,1029,Onboarding,2017-02-09,2017-03-11,2017-03-27,Completed,64.0,4.0,No
+84,1029,Compliance & Ethics,2017-02-08,2017-04-09,2017-03-27,Completed,52.0,3.0,No
+85,1030,Onboarding,2017-08-17,2017-09-16,2017-09-12,Completed,85.0,4.0,No
+86,1030,Compliance & Ethics,2017-08-13,2017-10-12,2017-10-02,Completed,89.0,3.0,No
+87,1030,Technical Skills,2017-12-16,2018-03-16,2018-02-13,Completed,79.0,12.0,No
+88,1031,Onboarding,2017-05-11,2017-06-10,2017-06-21,Completed,93.0,4.0,No
+89,1031,Compliance & Ethics,2017-06-15,2017-08-14,2017-08-18,Completed,82.0,3.0,No
+90,1031,Technical Skills,2017-10-28,2018-01-26,2017-11-20,Completed,84.0,12.0,No
+91,1032,Onboarding,2020-01-14,2020-02-13,,In Progress,,1.0,Yes
+92,1032,Compliance & Ethics,2019-12-22,2020-02-20,,In Progress,,1.8,Yes
+93,1032,Customer Service Excellence,2020-05-24,2020-07-23,,In Progress,,2.3,Yes
+94,1033,Onboarding,2017-03-10,2017-04-09,2017-03-16,Completed,82.0,4.0,No
+95,1033,Compliance & Ethics,2017-03-14,2017-05-13,2017-04-01,Completed,76.0,3.0,No
+96,1034,Onboarding,2018-02-23,2018-03-25,2018-04-05,Completed,85.0,4.0,No
+97,1034,Compliance & Ethics,2018-03-25,2018-05-24,2018-04-12,Completed,78.0,3.0,No
+98,1034,Technical Skills,2018-07-16,2018-10-14,,Not Started,,0.0,Yes
+99,1035,Onboarding,2019-08-09,2019-09-08,2019-09-29,Completed,89.0,4.0,No
+100,1035,Compliance & Ethics,2019-08-08,2019-10-07,2019-09-12,Completed,77.0,3.0,No
+101,1035,Customer Service Excellence,2019-12-18,2020-02-16,2020-01-16,Completed,86.0,6.0,No
+102,1036,Onboarding,2018-05-31,2018-06-30,2018-06-20,Completed,81.0,4.0,No
+103,1036,Compliance & Ethics,2018-05-17,2018-07-16,,In Progress,,1.4,Yes
+104,1036,Leadership Essentials,2018-08-02,2018-10-31,2018-08-07,Completed,78.0,8.0,No
+105,1036,Technical Skills,2018-06-03,2018-09-01,,Not Started,,0.0,Yes
+106,1037,Onboarding,2017-11-26,2017-12-26,2018-01-09,Completed,86.0,4.0,No
+107,1037,Compliance & Ethics,2017-10-26,2017-12-25,,Not Started,,0.0,Yes
+108,1037,Technical Skills,2017-12-14,2018-03-14,2018-03-29,Completed,73.0,12.0,No
+109,1038,Onboarding,2019-11-24,2019-12-24,2019-12-19,Completed,100.0,4.0,No
+110,1038,Compliance & Ethics,2019-10-22,2019-12-21,2019-11-08,Completed,79.0,3.0,No
+111,1038,Customer Service Excellence,2020-04-26,2020-06-25,2020-06-04,Completed,78.0,6.0,No
+112,1039,Onboarding,2020-01-14,2020-02-13,2020-03-04,Completed,81.0,4.0,No
+113,1039,Compliance & Ethics,2019-12-31,2020-02-29,2020-01-08,Completed,82.0,3.0,No
+114,1039,Leadership Essentials,2020-03-17,2020-06-15,,Not Started,,0.0,No
+115,1039,Technical Skills,2020-03-06,2020-06-04,,Not Started,,0.0,No
+116,1040,Onboarding,2019-07-11,2019-08-10,,Not Started,,0.0,Yes
+117,1040,Compliance & Ethics,2019-07-13,2019-09-11,,Not Started,,0.0,Yes
+118,1041,Onboarding,2017-10-23,2017-11-22,2017-11-07,Completed,84.0,4.0,No
+119,1041,Compliance & Ethics,2017-10-17,2017-12-16,2017-10-30,Completed,85.0,3.0,No
+120,1041,Technical Skills,2017-11-13,2018-02-11,2018-01-18,Completed,76.0,12.0,No
+121,1042,Onboarding,2017-07-26,2017-08-25,2017-08-06,Completed,82.0,4.0,No
+122,1042,Compliance & Ethics,2017-07-18,2017-09-16,2017-09-22,Completed,78.0,3.0,No
+123,1042,Technical Skills,2017-11-14,2018-02-12,2018-01-26,Completed,77.0,12.0,No
+124,1043,Onboarding,2020-06-17,2020-07-17,,Not Started,,0.0,No
+125,1043,Compliance & Ethics,2020-06-10,2020-08-09,2020-07-03,Completed,66.0,3.0,No
+126,1044,Onboarding,2019-02-02,2019-03-04,,Not Started,,0.0,Yes
+127,1044,Compliance & Ethics,2018-12-30,2019-02-28,,Not Started,,0.0,Yes
+128,1044,Technical Skills,2019-06-08,2019-09-06,2019-07-04,Completed,65.0,12.0,No
+129,1045,Onboarding,2017-04-28,2017-05-28,2017-06-17,Completed,93.0,4.0,No
+130,1045,Compliance & Ethics,2017-04-19,2017-06-18,2017-06-10,Completed,78.0,3.0,No
+131,1045,Customer Service Excellence,2017-07-22,2017-09-20,2017-08-02,Completed,77.0,6.0,No
+132,1046,Onboarding,2018-10-06,2018-11-05,2018-11-21,Completed,99.0,4.0,No
+133,1046,Compliance & Ethics,2018-10-03,2018-12-02,2018-12-24,Completed,82.0,3.0,No
+134,1046,Technical Skills,2018-11-26,2019-02-24,2018-12-17,Completed,81.0,12.0,No
+135,1047,Onboarding,2019-12-21,2020-01-20,2020-02-09,Completed,74.0,4.0,No
+136,1047,Compliance & Ethics,2020-01-10,2020-03-10,2020-03-29,Completed,83.0,3.0,No
+137,1048,Onboarding,2020-09-17,2020-10-17,,In Progress,,2.0,Yes
+138,1048,Compliance & Ethics,2020-09-09,2020-11-08,2020-09-20,Completed,78.0,3.0,No
+139,1048,Leadership Essentials,2020-12-22,2021-03-22,,In Progress,,5.4,No
+140,1048,Customer Service Excellence,2020-12-17,2021-02-15,2020-12-20,Completed,68.0,6.0,No
+141,1049,Onboarding,2017-12-09,2018-01-08,2018-01-04,Completed,98.0,4.0,No
+142,1049,Compliance & Ethics,2017-12-08,2018-02-06,2018-01-23,Completed,74.0,3.0,No
+143,1049,Technical Skills,2018-04-12,2018-07-11,2018-07-05,Completed,94.0,12.0,No
+144,1050,Onboarding,2020-11-17,2020-12-17,2020-12-14,Completed,78.0,4.0,No
+145,1050,Compliance & Ethics,2020-11-07,2021-01-06,,In Progress,,0.7,No
+146,1051,Onboarding,2017-02-16,2017-03-18,2017-02-20,Completed,80.0,4.0,No
+147,1051,Compliance & Ethics,2017-03-04,2017-05-03,2017-03-16,Completed,76.0,3.0,No
+148,1051,Technical Skills,2017-06-30,2017-09-28,2017-07-11,Completed,70.0,12.0,No
+149,1052,Onboarding,2018-07-15,2018-08-14,2018-07-28,Completed,89.0,4.0,No
+150,1052,Compliance & Ethics,2018-08-17,2018-10-16,2018-09-26,Completed,72.0,3.0,No
+151,1052,Customer Service Excellence,2018-11-16,2019-01-15,2018-12-01,Completed,91.0,6.0,No
+152,1053,Onboarding,2018-03-30,2018-04-29,2018-04-21,Completed,84.0,4.0,No
+153,1053,Compliance & Ethics,2018-04-09,2018-06-08,2018-04-20,Completed,80.0,3.0,No
+154,1053,Leadership Essentials,2018-05-07,2018-08-05,2018-08-01,Completed,69.0,8.0,No
+155,1054,Onboarding,2017-02-09,2017-03-11,2017-03-23,Completed,96.0,4.0,No
+156,1054,Compliance & Ethics,2017-02-13,2017-04-14,2017-04-24,Completed,71.0,3.0,No
+157,1054,Leadership Essentials,2017-07-19,2017-10-17,2017-10-14,Completed,80.0,8.0,No
+158,1055,Onboarding,2018-01-26,2018-02-25,2018-02-12,Completed,81.0,4.0,No
+159,1055,Compliance & Ethics,2018-01-20,2018-03-21,2018-03-26,Completed,89.0,3.0,No
+160,1055,Technical Skills,2018-03-29,2018-06-27,2018-05-18,Completed,88.0,12.0,No
+161,1056,Onboarding,2018-06-30,2018-07-30,2018-07-18,Completed,81.0,4.0,No
+162,1056,Compliance & Ethics,2018-06-16,2018-08-15,2018-07-25,Completed,99.0,3.0,No
+163,1056,Leadership Essentials,2018-12-10,2019-03-10,2019-03-18,Completed,82.0,8.0,No
+164,1056,Customer Service Excellence,2018-08-24,2018-10-23,2018-11-07,Completed,78.0,6.0,No
+165,1057,Onboarding,2020-04-18,2020-05-18,2020-04-24,Completed,80.0,4.0,No
+166,1057,Compliance & Ethics,2020-05-07,2020-07-06,2020-06-19,Completed,92.0,3.0,No
+167,1057,Technical Skills,2020-09-30,2020-12-29,2020-10-20,Completed,81.0,12.0,No
+168,1058,Onboarding,2018-07-30,2018-08-29,2018-09-13,Completed,88.0,4.0,No
+169,1058,Compliance & Ethics,2018-07-25,2018-09-23,2018-09-09,Completed,71.0,3.0,No
+170,1058,Technical Skills,2018-12-22,2019-03-22,2019-03-21,Completed,70.0,12.0,No
+171,1059,Onboarding,2020-03-08,2020-04-07,2020-04-22,Completed,83.0,4.0,No
+172,1059,Compliance & Ethics,2020-02-17,2020-04-17,2020-04-15,Completed,80.0,3.0,No
+173,1059,Customer Service Excellence,2020-05-15,2020-07-14,2020-07-30,Completed,76.0,6.0,No
+174,1060,Onboarding,2019-12-28,2020-01-27,2020-02-15,Completed,95.0,4.0,No
+175,1060,Compliance & Ethics,2020-01-14,2020-03-14,,Not Started,,0.0,Yes
+176,1061,Onboarding,2018-07-14,2018-08-13,2018-08-01,Completed,88.0,4.0,No
+177,1061,Compliance & Ethics,2018-07-16,2018-09-14,2018-07-24,Completed,84.0,3.0,No
+178,1062,Onboarding,2019-04-09,2019-05-09,2019-05-18,Completed,86.0,4.0,No
+179,1062,Compliance & Ethics,2019-03-25,2019-05-24,,In Progress,,1.3,Yes
+180,1062,Customer Service Excellence,2019-08-30,2019-10-29,,In Progress,,3.1,Yes
+181,1063,Onboarding,2017-12-26,2018-01-25,2018-01-18,Completed,73.0,4.0,No
+182,1063,Compliance & Ethics,2017-12-18,2018-02-16,2018-03-04,Completed,75.0,3.0,No
+183,1063,Customer Service Excellence,2017-12-26,2018-02-24,2018-01-09,Completed,82.0,6.0,No
+184,1064,Onboarding,2017-02-05,2017-03-07,2017-02-15,Completed,80.0,4.0,No
+185,1064,Compliance & Ethics,2017-02-25,2017-04-26,,Not Started,,0.0,Yes
+186,1064,Customer Service Excellence,2017-03-22,2017-05-21,2017-03-27,Completed,82.0,6.0,No
+187,1065,Onboarding,2019-02-27,2019-03-29,2019-03-26,Completed,89.0,4.0,No
+188,1065,Compliance & Ethics,2019-01-16,2019-03-17,2019-02-10,Completed,89.0,3.0,No
+189,1065,Customer Service Excellence,2019-05-29,2019-07-28,2019-08-07,Completed,89.0,6.0,No
+190,1066,Onboarding,2019-02-04,2019-03-06,2019-03-10,Completed,81.0,4.0,No
+191,1066,Compliance & Ethics,2019-02-27,2019-04-28,2019-03-29,Completed,80.0,3.0,No
+192,1067,Onboarding,2017-01-24,2017-02-23,2017-02-14,Completed,96.0,4.0,No
+193,1067,Compliance & Ethics,2017-02-25,2017-04-26,,In Progress,,1.9,Yes
+194,1067,Customer Service Excellence,2017-03-12,2017-05-11,2017-04-11,Completed,65.0,6.0,No
+195,1068,Onboarding,2018-12-02,2019-01-01,2019-01-22,Completed,75.0,4.0,No
+196,1068,Compliance & Ethics,2019-01-14,2019-03-15,2019-03-22,Completed,78.0,3.0,No
+197,1068,Customer Service Excellence,2019-02-02,2019-04-03,2019-04-24,Completed,96.0,6.0,No
+198,1069,Onboarding,2018-02-10,2018-03-12,2018-03-11,Completed,78.0,4.0,No
+199,1069,Compliance & Ethics,2018-02-04,2018-04-05,2018-04-04,Completed,87.0,3.0,No
+200,1069,Customer Service Excellence,2018-07-01,2018-08-30,2018-08-16,Completed,86.0,6.0,No
+201,1070,Onboarding,2019-04-18,2019-05-18,2019-05-05,Completed,98.0,4.0,No
+202,1070,Compliance & Ethics,2019-04-28,2019-06-27,,In Progress,,1.0,Yes
+203,1070,Technical Skills,2019-10-14,2020-01-12,2019-11-28,Completed,88.0,12.0,No
+204,1071,Onboarding,2018-10-24,2018-11-23,2018-10-31,Completed,75.0,4.0,No
+205,1071,Compliance & Ethics,2018-10-21,2018-12-20,2018-10-28,Completed,77.0,3.0,No
+206,1071,Technical Skills,2019-02-27,2019-05-28,2019-03-25,Completed,89.0,12.0,No
+207,1072,Onboarding,2019-01-13,2019-02-12,2019-01-29,Completed,87.0,4.0,No
+208,1072,Compliance & Ethics,2018-12-25,2019-02-23,2019-03-04,Completed,82.0,3.0,No
+209,1072,Customer Service Excellence,2019-01-15,2019-03-16,2019-01-30,Completed,94.0,6.0,No
+210,1073,Onboarding,2018-08-25,2018-09-24,2018-10-05,Completed,95.0,4.0,No
+211,1073,Compliance & Ethics,2018-08-21,2018-10-20,2018-10-10,Completed,92.0,3.0,No
+212,1073,Technical Skills,2018-12-14,2019-03-14,2019-03-23,Completed,83.0,12.0,No
+213,1074,Onboarding,2018-08-07,2018-09-06,2018-09-12,Completed,85.0,4.0,No
+214,1074,Compliance & Ethics,2018-07-18,2018-09-16,2018-09-18,Completed,80.0,3.0,No
+215,1074,Customer Service Excellence,2018-07-30,2018-09-28,,Not Started,,0.0,Yes
+216,1075,Onboarding,2019-06-17,2019-07-17,2019-07-27,Completed,75.0,4.0,No
+217,1075,Compliance & Ethics,2019-06-13,2019-08-12,2019-07-08,Completed,67.0,3.0,No
+218,1075,Customer Service Excellence,2019-09-06,2019-11-05,2019-10-28,Completed,77.0,6.0,No
+219,1076,Onboarding,2019-06-25,2019-07-25,2019-07-29,Completed,92.0,4.0,No
+220,1076,Compliance & Ethics,2019-06-24,2019-08-23,2019-08-31,Completed,81.0,3.0,No
+221,1076,Technical Skills,2019-09-10,2019-12-09,,Not Started,,0.0,No
+222,1077,Onboarding,2018-12-14,2019-01-13,2018-12-21,Completed,88.0,4.0,No
+223,1077,Compliance & Ethics,2018-12-06,2019-02-04,2019-01-10,Completed,85.0,3.0,No
+224,1077,Customer Service Excellence,2019-04-30,2019-06-29,2019-06-10,Completed,82.0,6.0,No
+225,1078,Onboarding,2017-10-07,2017-11-06,2017-11-09,Completed,100.0,4.0,No
+226,1078,Compliance & Ethics,2017-08-31,2017-10-30,2017-09-03,Completed,97.0,3.0,No
+227,1079,Onboarding,2017-06-04,2017-07-04,2017-07-16,Completed,85.0,4.0,No
+228,1079,Compliance & Ethics,2017-05-23,2017-07-22,2017-07-31,Completed,67.0,3.0,No
+229,1079,Customer Service Excellence,2017-11-20,2018-01-19,2017-12-26,Completed,81.0,6.0,No
+230,1080,Onboarding,2019-05-14,2019-06-13,2019-05-26,Completed,83.0,4.0,No
+231,1080,Compliance & Ethics,2019-05-16,2019-07-15,,In Progress,,1.5,Yes
+232,1080,Technical Skills,2019-09-30,2019-12-29,2019-12-10,Completed,80.0,12.0,No
+233,1081,Onboarding,2019-07-30,2019-08-29,2019-08-05,Completed,79.0,4.0,No
+234,1081,Compliance & Ethics,2019-08-10,2019-10-09,2019-09-19,Completed,69.0,3.0,No
+235,1081,Leadership Essentials,2019-09-03,2019-12-02,2019-09-24,Completed,81.0,8.0,No
+236,1082,Onboarding,2017-03-14,2017-04-13,2017-03-24,Completed,100.0,4.0,No
+237,1082,Compliance & Ethics,2017-03-02,2017-05-01,2017-04-07,Completed,97.0,3.0,No
+238,1082,Customer Service Excellence,2017-06-18,2017-08-17,2017-07-05,Completed,100.0,6.0,No
+239,1083,Onboarding,2017-09-09,2017-10-09,2017-10-17,Completed,91.0,4.0,No
+240,1083,Compliance & Ethics,2017-09-25,2017-11-24,2017-11-26,Completed,87.0,3.0,No
+241,1083,Customer Service Excellence,2017-10-15,2017-12-14,2017-12-31,Completed,89.0,6.0,No
+242,1084,Onboarding,2018-09-14,2018-10-14,2018-09-27,Completed,91.0,4.0,No
+243,1084,Compliance & Ethics,2018-09-25,2018-11-24,2018-10-03,Completed,79.0,3.0,No
+244,1084,Customer Service Excellence,2018-12-11,2019-02-09,2019-01-22,Completed,88.0,6.0,No
+245,1085,Onboarding,2017-10-27,2017-11-26,2017-11-29,Completed,85.0,4.0,No
+246,1085,Compliance & Ethics,2017-11-21,2018-01-20,2017-12-30,Completed,71.0,3.0,No
+247,1085,Customer Service Excellence,2018-04-05,2018-06-04,2018-06-11,Completed,67.0,6.0,No
+248,1086,Onboarding,2019-03-05,2019-04-04,2019-03-16,Completed,88.0,4.0,No
+249,1086,Compliance & Ethics,2019-02-19,2019-04-20,2019-04-04,Completed,81.0,3.0,No
+250,1086,Leadership Essentials,2019-04-28,2019-07-27,2019-08-05,Completed,77.0,8.0,No
+251,1086,Customer Service Excellence,2019-06-22,2019-08-21,2019-08-02,Completed,94.0,6.0,No
+252,1087,Onboarding,2017-05-15,2017-06-14,2017-06-01,Completed,100.0,4.0,No
+253,1087,Compliance & Ethics,2017-05-18,2017-07-17,2017-07-21,Completed,83.0,3.0,No
+254,1087,Technical Skills,2017-09-17,2017-12-16,2017-10-14,Completed,74.0,12.0,No
+255,1088,Onboarding,2018-01-30,2018-03-01,2018-02-05,Completed,89.0,4.0,No
+256,1088,Compliance & Ethics,2018-01-24,2018-03-25,2018-04-16,Completed,92.0,3.0,No
+257,1089,Onboarding,2020-03-01,2020-03-31,2020-03-25,Completed,87.0,4.0,No
+258,1089,Compliance & Ethics,2020-02-20,2020-04-20,2020-03-22,Completed,76.0,3.0,No
+259,1089,Technical Skills,2020-03-24,2020-06-22,,Not Started,,0.0,Yes
+260,1090,Onboarding,2017-09-24,2017-10-24,2017-11-02,Completed,79.0,4.0,No
+261,1090,Compliance & Ethics,2017-09-23,2017-11-22,,In Progress,,0.6,Yes
+262,1090,Technical Skills,2018-03-24,2018-06-22,2018-07-02,Completed,85.0,12.0,No
+263,1091,Onboarding,2017-11-29,2017-12-29,2018-01-14,Completed,95.0,4.0,No
+264,1091,Compliance & Ethics,2017-12-21,2018-02-19,2018-02-12,Completed,84.0,3.0,No
+265,1091,Technical Skills,2018-05-31,2018-08-29,2018-09-02,Completed,88.0,12.0,No
+266,1092,Onboarding,2017-05-22,2017-06-21,,Not Started,,0.0,Yes
+267,1092,Compliance & Ethics,2017-05-31,2017-07-30,2017-06-20,Completed,79.0,3.0,No
+268,1092,Leadership Essentials,2017-08-13,2017-11-11,2017-11-29,Completed,84.0,8.0,No
+269,1092,Customer Service Excellence,2017-07-29,2017-09-27,2017-08-18,Completed,71.0,6.0,No
+270,1093,Onboarding,2017-06-19,2017-07-19,2017-07-03,Completed,90.0,4.0,No
+271,1093,Compliance & Ethics,2017-06-02,2017-08-01,2017-06-17,Completed,84.0,3.0,No
+272,1093,Technical Skills,2017-06-22,2017-09-20,2017-08-27,Completed,85.0,12.0,No
+273,1094,Onboarding,2017-10-18,2017-11-17,2017-11-01,Completed,80.0,4.0,No
+274,1094,Compliance & Ethics,2017-10-15,2017-12-14,,In Progress,,1.2,Yes
+275,1094,Customer Service Excellence,2018-01-18,2018-03-19,,In Progress,,1.8,Yes
+276,1095,Onboarding,2017-06-05,2017-07-05,2017-07-29,Completed,79.0,4.0,No
+277,1095,Compliance & Ethics,2017-06-22,2017-08-21,2017-08-04,Completed,70.0,3.0,No
+278,1095,Leadership Essentials,2017-10-25,2018-01-23,2017-12-12,Completed,71.0,8.0,No
+279,1095,Technical Skills,2017-08-19,2017-11-17,2017-11-14,Completed,70.0,12.0,No
+280,1096,Onboarding,2017-10-21,2017-11-20,2017-11-02,Completed,73.0,4.0,No
+281,1096,Compliance & Ethics,2017-09-28,2017-11-27,2017-11-29,Completed,70.0,3.0,No
+282,1096,Customer Service Excellence,2017-11-26,2018-01-25,2018-02-18,Completed,63.0,6.0,No
+283,1097,Onboarding,2017-04-16,2017-05-16,,In Progress,,0.9,Yes
+284,1097,Compliance & Ethics,2017-05-28,2017-07-27,2017-08-11,Completed,80.0,3.0,No
+285,1097,Leadership Essentials,2017-07-01,2017-09-29,2017-08-10,Completed,79.0,8.0,No
+286,1097,Customer Service Excellence,2017-05-19,2017-07-18,2017-06-03,Completed,76.0,6.0,No
+287,1098,Onboarding,2018-09-26,2018-10-26,2018-10-27,Completed,85.0,4.0,No
+288,1098,Compliance & Ethics,2018-09-26,2018-11-25,,In Progress,,1.3,Yes
+289,1098,Customer Service Excellence,2018-11-26,2019-01-25,2019-02-09,Completed,100.0,6.0,No
+290,1099,Onboarding,2019-10-15,2019-11-14,,In Progress,,2.6,Yes
+291,1099,Compliance & Ethics,2019-10-23,2019-12-22,2019-12-17,Completed,92.0,3.0,No
+292,1099,Customer Service Excellence,2019-11-18,2020-01-17,2020-02-10,Completed,84.0,6.0,No
+293,1100,Onboarding,2018-05-21,2018-06-20,2018-06-03,Completed,85.0,4.0,No
+294,1100,Compliance & Ethics,2018-05-24,2018-07-23,,Not Started,,0.0,Yes
+295,1100,Customer Service Excellence,2018-08-15,2018-10-14,2018-09-01,Completed,87.0,6.0,No
+296,1101,Onboarding,2017-06-28,2017-07-28,2017-07-07,Completed,97.0,4.0,No
+297,1101,Compliance & Ethics,2017-07-19,2017-09-17,2017-10-10,Completed,82.0,3.0,No
+298,1101,Customer Service Excellence,2017-11-26,2018-01-25,2018-02-15,Completed,83.0,6.0,No
+299,1102,Onboarding,2018-07-10,2018-08-09,2018-08-08,Completed,88.0,4.0,No
+300,1102,Compliance & Ethics,2018-06-26,2018-08-25,2018-07-04,Completed,92.0,3.0,No
+301,1102,Technical Skills,2018-11-28,2019-02-26,2018-12-30,Completed,74.0,12.0,No
+302,1103,Onboarding,2020-07-09,2020-08-08,2020-07-23,Completed,89.0,4.0,No
+303,1103,Compliance & Ethics,2020-07-27,2020-09-25,2020-10-13,Completed,74.0,3.0,No
+304,1103,Customer Service Excellence,2020-12-20,2021-02-18,,In Progress,,1.2,No
+305,1104,Onboarding,2019-05-27,2019-06-26,2019-06-22,Completed,96.0,4.0,No
+306,1104,Compliance & Ethics,2019-05-26,2019-07-25,,Not Started,,0.0,Yes
+307,1105,Onboarding,2017-12-21,2018-01-20,2018-02-03,Completed,92.0,4.0,No
+308,1105,Compliance & Ethics,2017-11-23,2018-01-22,2017-12-05,Completed,78.0,3.0,No
+309,1105,Customer Service Excellence,2018-02-16,2018-04-17,2018-05-11,Completed,90.0,6.0,No
+310,1106,Onboarding,2017-07-30,2017-08-29,2017-08-28,Completed,89.0,4.0,No
+311,1106,Compliance & Ethics,2017-08-11,2017-10-10,,In Progress,,0.8,Yes
+312,1106,Technical Skills,2017-11-18,2018-02-16,2017-12-07,Completed,84.0,12.0,No
+313,1107,Onboarding,2017-09-21,2017-10-21,,In Progress,,2.0,Yes
+314,1107,Compliance & Ethics,2017-09-09,2017-11-08,2017-10-15,Completed,80.0,3.0,No
+315,1107,Customer Service Excellence,2017-11-23,2018-01-22,2018-01-22,Completed,90.0,6.0,No
+316,1108,Onboarding,2017-10-26,2017-11-25,2017-12-18,Completed,91.0,4.0,No
+317,1108,Compliance & Ethics,2017-10-22,2017-12-21,2017-11-29,Completed,86.0,3.0,No
+318,1108,Customer Service Excellence,2017-12-16,2018-02-14,2018-02-20,Completed,86.0,6.0,No
+319,1109,Onboarding,2018-07-08,2018-08-07,2018-08-31,Completed,79.0,4.0,No
+320,1109,Compliance & Ethics,2018-06-27,2018-08-26,2018-08-11,Completed,85.0,3.0,No
+321,1110,Onboarding,2018-05-03,2018-06-02,2018-06-12,Completed,100.0,4.0,No
+322,1110,Compliance & Ethics,2018-04-13,2018-06-12,2018-06-02,Completed,77.0,3.0,No
+323,1110,Customer Service Excellence,2018-08-28,2018-10-27,2018-10-29,Completed,65.0,6.0,No
+324,1111,Onboarding,2017-02-22,2017-03-24,2017-04-14,Completed,92.0,4.0,No
+325,1111,Compliance & Ethics,2017-03-16,2017-05-15,2017-05-02,Completed,85.0,3.0,No
+326,1111,Customer Service Excellence,2017-03-26,2017-05-25,2017-05-02,Completed,65.0,6.0,No
+327,1112,Onboarding,2018-09-15,2018-10-15,2018-09-21,Completed,90.0,4.0,No
+328,1112,Compliance & Ethics,2018-09-30,2018-11-29,,Not Started,,0.0,Yes
+329,1112,Technical Skills,2019-02-01,2019-05-02,2019-02-22,Completed,69.0,12.0,No
+330,1113,Onboarding,2018-04-15,2018-05-15,2018-05-02,Completed,88.0,4.0,No
+331,1113,Compliance & Ethics,2018-04-11,2018-06-10,2018-04-18,Completed,88.0,3.0,No
+332,1113,Customer Service Excellence,2018-07-06,2018-09-04,2018-07-19,Completed,86.0,6.0,No
+333,1114,Onboarding,2017-07-07,2017-08-06,2017-08-26,Completed,82.0,4.0,No
+334,1114,Compliance & Ethics,2017-06-09,2017-08-08,2017-07-03,Completed,73.0,3.0,No
+335,1114,Customer Service Excellence,2017-10-04,2017-12-03,2017-10-16,Completed,76.0,6.0,No
+336,1115,Onboarding,2019-03-25,2019-04-24,2019-04-16,Completed,82.0,4.0,No
+337,1115,Compliance & Ethics,2019-03-19,2019-05-18,2019-05-18,Completed,96.0,3.0,No
+338,1115,Customer Service Excellence,2019-06-17,2019-08-16,2019-08-17,Completed,80.0,6.0,No
+339,1116,Onboarding,2017-03-13,2017-04-12,2017-04-05,Completed,82.0,4.0,No
+340,1116,Compliance & Ethics,2017-03-20,2017-05-19,2017-05-17,Completed,76.0,3.0,No
+341,1116,Technical Skills,2017-09-07,2017-12-06,2017-11-27,Completed,70.0,12.0,No
+342,1117,Onboarding,2020-04-23,2020-05-23,2020-05-31,Completed,74.0,4.0,No
+343,1117,Compliance & Ethics,2020-04-17,2020-06-16,2020-06-03,Completed,65.0,3.0,No
+344,1118,Onboarding,2017-06-28,2017-07-28,2017-07-30,Completed,77.0,4.0,No
+345,1118,Compliance & Ethics,2017-06-11,2017-08-10,2017-07-19,Completed,84.0,3.0,No
+346,1118,Technical Skills,2017-08-05,2017-11-03,2017-10-07,Completed,84.0,12.0,No
+347,1119,Onboarding,2019-06-28,2019-07-28,2019-08-14,Completed,83.0,4.0,No
+348,1119,Compliance & Ethics,2019-06-21,2019-08-20,2019-07-03,Completed,76.0,3.0,No
+349,1119,Customer Service Excellence,2019-10-20,2019-12-19,2019-12-28,Completed,64.0,6.0,No
+350,1120,Onboarding,2020-09-09,2020-10-09,2020-10-23,Completed,84.0,4.0,No
+351,1120,Compliance & Ethics,2020-08-14,2020-10-13,2020-10-23,Completed,72.0,3.0,No
+352,1121,Onboarding,2020-08-05,2020-09-04,2020-08-28,Completed,94.0,4.0,No
+353,1121,Compliance & Ethics,2020-08-16,2020-10-15,2020-11-03,Completed,78.0,3.0,No
+354,1122,Onboarding,2019-03-11,2019-04-10,2019-04-24,Completed,78.0,4.0,No
+355,1122,Compliance & Ethics,2019-03-30,2019-05-29,,In Progress,,2.0,Yes
+356,1122,Customer Service Excellence,2019-04-03,2019-06-02,,Not Started,,0.0,Yes
+357,1123,Onboarding,2019-06-26,2019-07-26,2019-07-30,Completed,68.0,4.0,No
+358,1123,Compliance & Ethics,2019-06-21,2019-08-20,2019-06-28,Completed,86.0,3.0,No
+359,1123,Leadership Essentials,2019-09-08,2019-12-07,2019-12-19,Completed,85.0,8.0,No
+360,1124,Onboarding,2018-03-18,2018-04-17,2018-05-07,Completed,79.0,4.0,No
+361,1124,Compliance & Ethics,2018-03-05,2018-05-04,2018-05-13,Completed,94.0,3.0,No
+362,1124,Customer Service Excellence,2018-05-28,2018-07-27,2018-06-09,Completed,83.0,6.0,No
+363,1125,Onboarding,2019-02-09,2019-03-11,2019-02-27,Completed,87.0,4.0,No
+364,1125,Compliance & Ethics,2019-02-09,2019-04-10,2019-04-26,Completed,64.0,3.0,No
+365,1125,Leadership Essentials,2019-07-03,2019-10-01,2019-07-29,Completed,78.0,8.0,No
+366,1125,Technical Skills,2019-03-01,2019-05-30,2019-04-06,Completed,85.0,12.0,No
+367,1126,Onboarding,2017-06-06,2017-07-06,2017-07-23,Completed,100.0,4.0,No
+368,1126,Compliance & Ethics,2017-06-11,2017-08-10,2017-09-02,Completed,84.0,3.0,No
+369,1126,Customer Service Excellence,2017-07-17,2017-09-15,2017-08-10,Completed,85.0,6.0,No
+370,1127,Onboarding,2018-04-23,2018-05-23,,In Progress,,2.5,Yes
+371,1127,Compliance & Ethics,2018-04-17,2018-06-16,,In Progress,,0.9,Yes
+372,1127,Technical Skills,2018-06-15,2018-09-13,2018-07-17,Completed,70.0,12.0,No
+373,1128,Onboarding,2018-04-26,2018-05-26,2018-05-31,Completed,84.0,4.0,No
+374,1128,Compliance & Ethics,2018-04-29,2018-06-28,2018-05-17,Completed,86.0,3.0,No
+375,1128,Customer Service Excellence,2018-08-09,2018-10-08,2018-10-25,Completed,81.0,6.0,No
+376,1129,Onboarding,2020-01-14,2020-02-13,2020-02-24,Completed,100.0,4.0,No
+377,1129,Compliance & Ethics,2019-12-14,2020-02-12,2020-02-22,Completed,84.0,3.0,No
+378,1129,Technical Skills,2020-02-11,2020-05-11,2020-04-03,Completed,80.0,12.0,No
+379,1130,Onboarding,2018-06-12,2018-07-12,,Not Started,,0.0,Yes
+380,1130,Compliance & Ethics,2018-06-21,2018-08-20,2018-07-30,Completed,66.0,3.0,No
+381,1130,Customer Service Excellence,2018-11-22,2019-01-21,,In Progress,,2.6,Yes
+382,1131,Onboarding,2018-04-08,2018-05-08,,In Progress,,1.8,Yes
+383,1131,Compliance & Ethics,2018-03-01,2018-04-30,2018-05-22,Completed,84.0,3.0,No
+384,1131,Technical Skills,2018-05-19,2018-08-17,,In Progress,,6.1,Yes
+385,1132,Onboarding,2018-04-20,2018-05-20,2018-05-19,Completed,94.0,4.0,No
+386,1132,Compliance & Ethics,2018-04-07,2018-06-06,,Not Started,,0.0,Yes
+387,1132,Technical Skills,2018-09-05,2018-12-04,2018-12-15,Completed,83.0,12.0,No
+388,1133,Onboarding,2017-08-26,2017-09-25,2017-10-14,Completed,80.0,4.0,No
+389,1133,Compliance & Ethics,2017-09-21,2017-11-20,,In Progress,,2.0,Yes
+390,1133,Customer Service Excellence,2017-12-15,2018-02-13,2018-02-21,Completed,78.0,6.0,No
+391,1134,Onboarding,2017-03-15,2017-04-14,,Not Started,,0.0,Yes
+392,1134,Compliance & Ethics,2017-03-02,2017-05-01,2017-05-23,Completed,74.0,3.0,No
+393,1134,Customer Service Excellence,2017-04-07,2017-06-06,2017-05-12,Completed,88.0,6.0,No
+394,1135,Onboarding,2019-01-18,2019-02-17,,Not Started,,0.0,Yes
+395,1135,Compliance & Ethics,2019-01-09,2019-03-10,2019-01-18,Completed,88.0,3.0,No
+396,1135,Technical Skills,2019-02-19,2019-05-20,2019-05-12,Completed,75.0,12.0,No
+397,1136,Onboarding,2018-04-19,2018-05-19,2018-06-07,Completed,85.0,4.0,No
+398,1136,Compliance & Ethics,2018-04-26,2018-06-25,2018-04-29,Completed,66.0,3.0,No
+399,1136,Technical Skills,2018-09-03,2018-12-02,2018-10-20,Completed,81.0,12.0,No
+400,1137,Onboarding,2017-06-25,2017-07-25,,Not Started,,0.0,Yes
+401,1137,Compliance & Ethics,2017-06-14,2017-08-13,,Not Started,,0.0,Yes
+402,1137,Leadership Essentials,2017-11-29,2018-02-27,2018-03-06,Completed,90.0,8.0,No
+403,1138,Onboarding,2018-05-02,2018-06-01,2018-06-11,Completed,81.0,4.0,No
+404,1138,Compliance & Ethics,2018-05-21,2018-07-20,2018-08-13,Completed,80.0,3.0,No
+405,1139,Onboarding,2018-07-22,2018-08-21,2018-09-12,Completed,72.0,4.0,No
+406,1139,Compliance & Ethics,2018-07-22,2018-09-20,2018-08-20,Completed,89.0,3.0,No
+407,1140,Onboarding,2017-06-06,2017-07-06,2017-06-18,Completed,90.0,4.0,No
+408,1140,Compliance & Ethics,2017-05-24,2017-07-23,,In Progress,,1.7,Yes
+409,1140,Technical Skills,2017-06-30,2017-09-28,2017-07-07,Completed,99.0,12.0,No
+410,1141,Onboarding,2018-02-11,2018-03-13,2018-03-12,Completed,79.0,4.0,No
+411,1141,Compliance & Ethics,2018-03-13,2018-05-12,2018-05-05,Completed,92.0,3.0,No
+412,1141,Customer Service Excellence,2018-08-05,2018-10-04,2018-10-27,Completed,94.0,6.0,No
+413,1142,Onboarding,2019-11-07,2019-12-07,2019-12-19,Completed,78.0,4.0,No
+414,1142,Compliance & Ethics,2019-10-22,2019-12-21,2019-12-22,Completed,86.0,3.0,No
+415,1142,Leadership Essentials,2020-01-27,2020-04-26,2020-04-21,Completed,83.0,8.0,No
+416,1142,Technical Skills,2020-03-13,2020-06-11,,Not Started,,0.0,Yes
+417,1143,Onboarding,2017-05-08,2017-06-07,,In Progress,,1.2,Yes
+418,1143,Compliance & Ethics,2017-04-20,2017-06-19,2017-05-28,Completed,77.0,3.0,No
+419,1143,Leadership Essentials,2017-07-28,2017-10-26,,In Progress,,3.2,Yes
+420,1143,Customer Service Excellence,2017-09-05,2017-11-04,2017-11-05,Completed,89.0,6.0,No
+421,1144,Compliance & Ethics,2020-12-23,2021-02-21,,In Progress,,1.0,No
+422,1145,Onboarding,2020-05-15,2020-06-14,2020-06-26,Completed,100.0,4.0,No
+423,1145,Compliance & Ethics,2020-06-02,2020-08-01,2020-08-16,Completed,82.0,3.0,No
+424,1146,Onboarding,2018-11-28,2018-12-28,2018-12-31,Completed,80.0,4.0,No
+425,1146,Compliance & Ethics,2018-12-01,2019-01-30,,Not Started,,0.0,Yes
+426,1146,Customer Service Excellence,2019-01-04,2019-03-05,,Not Started,,0.0,Yes
+427,1147,Onboarding,2017-08-21,2017-09-20,2017-09-27,Completed,84.0,4.0,No
+428,1147,Compliance & Ethics,2017-08-01,2017-09-30,2017-10-14,Completed,91.0,3.0,No
+429,1147,Technical Skills,2017-09-28,2017-12-27,2017-10-31,Completed,85.0,12.0,No
+430,1148,Onboarding,2018-08-18,2018-09-17,2018-10-08,Completed,87.0,4.0,No
+431,1148,Compliance & Ethics,2018-08-23,2018-10-22,2018-09-14,Completed,92.0,3.0,No
+432,1148,Customer Service Excellence,2018-11-26,2019-01-25,2018-12-05,Completed,98.0,6.0,No
+433,1149,Onboarding,2019-06-05,2019-07-05,2019-07-10,Completed,74.0,4.0,No
+434,1149,Compliance & Ethics,2019-07-04,2019-09-02,,Not Started,,0.0,No
+435,1150,Onboarding,2019-07-31,2019-08-30,2019-08-21,Completed,89.0,4.0,No
+436,1150,Compliance & Ethics,2019-08-15,2019-10-14,,In Progress,,1.9,Yes
+437,1150,Customer Service Excellence,2019-08-13,2019-10-12,2019-08-20,Completed,84.0,6.0,No
+438,1151,Onboarding,2019-04-10,2019-05-10,2019-05-19,Completed,92.0,4.0,No
+439,1151,Compliance & Ethics,2019-04-01,2019-05-31,2019-05-14,Completed,68.0,3.0,No
+440,1152,Onboarding,2018-03-02,2018-04-01,2018-04-09,Completed,92.0,4.0,No
+441,1152,Compliance & Ethics,2018-03-02,2018-05-01,2018-04-02,Completed,77.0,3.0,No
+442,1153,Onboarding,2018-05-19,2018-06-18,2018-06-20,Completed,68.0,4.0,No
+443,1153,Compliance & Ethics,2018-06-08,2018-08-07,2018-06-29,Completed,97.0,3.0,No
+444,1153,Customer Service Excellence,2018-09-20,2018-11-19,,Not Started,,0.0,Yes
+445,1154,Onboarding,2017-06-16,2017-07-16,2017-07-07,Completed,100.0,4.0,No
+446,1154,Compliance & Ethics,2017-06-17,2017-08-16,,Not Started,,0.0,Yes
+447,1154,Leadership Essentials,2017-08-06,2017-11-04,2017-08-22,Completed,100.0,8.0,No
+448,1155,Onboarding,2019-11-02,2019-12-02,2019-11-11,Completed,90.0,4.0,No
+449,1155,Compliance & Ethics,2019-11-13,2020-01-12,,Not Started,,0.0,Yes
+450,1155,Customer Service Excellence,2020-02-18,2020-04-18,,In Progress,,1.6,Yes
+451,1156,Onboarding,2017-05-09,2017-06-08,2017-05-31,Completed,85.0,4.0,No
+452,1156,Compliance & Ethics,2017-05-12,2017-07-11,2017-06-13,Completed,78.0,3.0,No
+453,1156,Customer Service Excellence,2017-10-27,2017-12-26,2017-11-22,Completed,70.0,6.0,No
+454,1157,Onboarding,2019-09-24,2019-10-24,2019-10-28,Completed,75.0,4.0,No
+455,1157,Compliance & Ethics,2019-10-20,2019-12-19,2019-12-22,Completed,85.0,3.0,No
+456,1157,Leadership Essentials,2019-12-16,2020-03-15,2019-12-23,Completed,85.0,8.0,No
+457,1157,Technical Skills,2019-12-02,2020-03-01,2020-01-18,Completed,93.0,12.0,No
+458,1158,Onboarding,2019-10-31,2019-11-30,,In Progress,,1.3,Yes
+459,1158,Compliance & Ethics,2019-11-01,2019-12-31,,In Progress,,1.6,Yes
+460,1158,Customer Service Excellence,2020-01-29,2020-03-29,2020-02-17,Completed,93.0,6.0,No
+461,1159,Onboarding,2017-05-19,2017-06-18,2017-06-21,Completed,89.0,4.0,No
+462,1159,Compliance & Ethics,2017-05-05,2017-07-04,2017-05-21,Completed,84.0,3.0,No
+463,1159,Technical Skills,2017-06-14,2017-09-12,,In Progress,,6.3,Yes
+464,1160,Onboarding,2018-04-28,2018-05-28,2018-06-17,Completed,66.0,4.0,No
+465,1160,Compliance & Ethics,2018-04-23,2018-06-22,2018-06-02,Completed,88.0,3.0,No
+466,1160,Leadership Essentials,2018-07-13,2018-10-11,2018-08-18,Completed,77.0,8.0,No
+467,1160,Customer Service Excellence,2018-06-12,2018-08-11,2018-08-22,Completed,62.0,6.0,No
+468,1161,Onboarding,2017-02-16,2017-03-18,2017-04-11,Completed,100.0,4.0,No
+469,1161,Compliance & Ethics,2017-02-28,2017-04-29,2017-03-31,Completed,97.0,3.0,No
+470,1161,Leadership Essentials,2017-05-18,2017-08-16,2017-06-14,Completed,71.0,8.0,No
+471,1162,Onboarding,2019-04-14,2019-05-14,,Not Started,,0.0,Yes
+472,1162,Compliance & Ethics,2019-05-01,2019-06-30,2019-07-06,Completed,71.0,3.0,No
+473,1162,Customer Service Excellence,2019-09-11,2019-11-10,,In Progress,,2.5,Yes
+474,1163,Onboarding,2017-10-03,2017-11-02,2017-10-27,Completed,93.0,4.0,No
+475,1163,Compliance & Ethics,2017-10-03,2017-12-02,2017-10-18,Completed,86.0,3.0,No
+476,1163,Technical Skills,2017-12-15,2018-03-15,2018-01-24,Completed,67.0,12.0,No
+477,1164,Onboarding,2020-06-29,2020-07-29,,In Progress,,2.5,Yes
+478,1164,Compliance & Ethics,2020-06-18,2020-08-17,2020-08-22,Completed,69.0,3.0,No
+479,1164,Customer Service Excellence,2020-09-25,2020-11-24,2020-10-06,Completed,99.0,6.0,No
+480,1165,Onboarding,2017-07-24,2017-08-23,2017-08-17,Completed,90.0,4.0,No
+481,1165,Compliance & Ethics,2017-06-30,2017-08-29,2017-07-14,Completed,83.0,3.0,No
+482,1165,Customer Service Excellence,2017-07-16,2017-09-14,,In Progress,,2.2,Yes
+483,1166,Onboarding,2020-07-22,2020-08-21,2020-08-03,Completed,86.0,4.0,No
+484,1166,Compliance & Ethics,2020-07-04,2020-09-02,2020-08-13,Completed,78.0,3.0,No
+485,1166,Leadership Essentials,2020-09-02,2020-12-01,2020-11-20,Completed,75.0,8.0,No
+486,1167,Onboarding,2019-07-20,2019-08-19,2019-08-04,Completed,97.0,4.0,No
+487,1167,Compliance & Ethics,2019-07-29,2019-09-27,2019-09-07,Completed,91.0,3.0,No
+488,1168,Onboarding,2018-01-30,2018-03-01,2018-02-12,Completed,78.0,4.0,No
+489,1168,Compliance & Ethics,2018-01-31,2018-04-01,2018-03-10,Completed,92.0,3.0,No
+490,1168,Technical Skills,2018-06-21,2018-09-19,,In Progress,,4.3,Yes
+491,1169,Onboarding,2019-08-30,2019-09-29,2019-09-28,Completed,76.0,4.0,No
+492,1169,Compliance & Ethics,2019-08-11,2019-10-10,2019-08-14,Completed,87.0,3.0,No
+493,1169,Technical Skills,2020-02-06,2020-05-06,2020-03-10,Completed,70.0,12.0,No
+494,1170,Onboarding,2019-06-28,2019-07-28,,In Progress,,1.0,Yes
+495,1170,Compliance & Ethics,2019-07-04,2019-09-02,2019-08-03,Completed,85.0,3.0,No
+496,1171,Onboarding,2020-11-10,2020-12-10,,Not Started,,0.0,Yes
+497,1171,Compliance & Ethics,2020-10-10,2020-12-09,2020-12-08,Completed,77.0,3.0,No
+498,1172,Onboarding,2017-03-14,2017-04-13,2017-04-16,Completed,87.0,4.0,No
+499,1172,Compliance & Ethics,2017-04-11,2017-06-10,2017-06-04,Completed,100.0,3.0,No
+500,1172,Customer Service Excellence,2017-04-29,2017-06-28,2017-05-02,Completed,76.0,6.0,No
+501,1173,Onboarding,2018-05-06,2018-06-05,2018-06-11,Completed,79.0,4.0,No
+502,1173,Compliance & Ethics,2018-06-13,2018-08-12,2018-06-27,Completed,78.0,3.0,No
+503,1174,Onboarding,2017-05-07,2017-06-06,2017-06-24,Completed,84.0,4.0,No
+504,1174,Compliance & Ethics,2017-04-20,2017-06-19,2017-06-03,Completed,86.0,3.0,No
+505,1174,Customer Service Excellence,2017-09-25,2017-11-24,2017-12-16,Completed,96.0,6.0,No
+506,1175,Onboarding,2018-06-10,2018-07-10,2018-07-10,Completed,100.0,4.0,No
+507,1175,Compliance & Ethics,2018-06-10,2018-08-09,2018-06-18,Completed,96.0,3.0,No
+508,1175,Leadership Essentials,2018-08-20,2018-11-18,2018-09-29,Completed,73.0,8.0,No
+509,1175,Customer Service Excellence,2018-08-12,2018-10-11,2018-08-16,Completed,79.0,6.0,No
+510,1176,Onboarding,2017-09-16,2017-10-16,2017-10-16,Completed,89.0,4.0,No
+511,1176,Compliance & Ethics,2017-10-05,2017-12-04,2017-11-21,Completed,100.0,3.0,No
+512,1177,Onboarding,2018-03-01,2018-03-31,2018-04-15,Completed,77.0,4.0,No
+513,1177,Compliance & Ethics,2018-02-15,2018-04-16,2018-05-01,Completed,79.0,3.0,No
+514,1177,Technical Skills,2018-08-03,2018-11-01,,In Progress,,7.6,Yes
+515,1178,Onboarding,2018-04-21,2018-05-21,2018-05-19,Completed,87.0,4.0,No
+516,1178,Compliance & Ethics,2018-04-27,2018-06-26,2018-05-21,Completed,70.0,3.0,No
+517,1178,Customer Service Excellence,2018-08-23,2018-10-22,2018-09-15,Completed,78.0,6.0,No
+518,1179,Onboarding,2018-06-16,2018-07-16,2018-07-26,Completed,98.0,4.0,No
+519,1179,Compliance & Ethics,2018-06-30,2018-08-29,,Not Started,,0.0,Yes
+520,1179,Customer Service Excellence,2018-12-21,2019-02-19,,In Progress,,3.2,Yes
+521,1180,Onboarding,2019-01-25,2019-02-24,2019-02-11,Completed,87.0,4.0,No
+522,1180,Compliance & Ethics,2019-01-05,2019-03-06,2019-03-17,Completed,96.0,3.0,No
+523,1180,Customer Service Excellence,2019-03-10,2019-05-09,2019-04-30,Completed,86.0,6.0,No
+524,1181,Onboarding,2019-04-06,2019-05-06,2019-04-13,Completed,78.0,4.0,No
+525,1181,Compliance & Ethics,2019-04-14,2019-06-13,2019-05-18,Completed,89.0,3.0,No
+526,1181,Technical Skills,2019-04-21,2019-07-20,2019-07-31,Completed,78.0,12.0,No
+527,1182,Onboarding,2019-11-29,2019-12-29,2019-12-10,Completed,86.0,4.0,No
+528,1182,Compliance & Ethics,2019-11-17,2020-01-16,2019-11-25,Completed,88.0,3.0,No
+529,1182,Customer Service Excellence,2020-01-08,2020-03-08,2020-02-01,Completed,84.0,6.0,No
+530,1183,Onboarding,2018-07-28,2018-08-27,2018-09-07,Completed,86.0,4.0,No
+531,1183,Compliance & Ethics,2018-08-05,2018-10-04,2018-10-11,Completed,86.0,3.0,No
+532,1184,Onboarding,2019-01-18,2019-02-17,2019-02-09,Completed,100.0,4.0,No
+533,1184,Compliance & Ethics,2019-01-28,2019-03-29,2019-02-22,Completed,89.0,3.0,No
+534,1184,Technical Skills,2019-06-23,2019-09-21,2019-07-13,Completed,81.0,12.0,No
+535,1185,Onboarding,2020-04-28,2020-05-28,2020-05-14,Completed,86.0,4.0,No
+536,1185,Compliance & Ethics,2020-05-06,2020-07-05,2020-05-10,Completed,70.0,3.0,No
+537,1185,Customer Service Excellence,2020-09-11,2020-11-10,2020-09-21,Completed,77.0,6.0,No
+538,1186,Onboarding,2017-12-31,2018-01-30,2018-02-13,Completed,87.0,4.0,No
+539,1186,Compliance & Ethics,2017-12-11,2018-02-09,2018-01-11,Completed,80.0,3.0,No
+540,1186,Customer Service Excellence,2018-06-18,2018-08-17,2018-07-19,Completed,84.0,6.0,No
+541,1187,Onboarding,2017-08-21,2017-09-20,2017-09-28,Completed,65.0,4.0,No
+542,1187,Compliance & Ethics,2017-07-25,2017-09-23,2017-09-26,Completed,70.0,3.0,No
+543,1187,Leadership Essentials,2018-01-15,2018-04-15,2018-04-14,Completed,68.0,8.0,No
+544,1188,Onboarding,2017-06-26,2017-07-26,2017-07-13,Completed,80.0,4.0,No
+545,1188,Compliance & Ethics,2017-07-07,2017-09-05,2017-08-23,Completed,85.0,3.0,No
+546,1188,Customer Service Excellence,2017-11-09,2018-01-08,2017-12-17,Completed,77.0,6.0,No
+547,1189,Onboarding,2019-12-09,2020-01-08,2019-12-22,Completed,94.0,4.0,No
+548,1189,Compliance & Ethics,2019-12-24,2020-02-22,2020-01-20,Completed,92.0,3.0,No
+549,1189,Customer Service Excellence,2020-01-04,2020-03-04,,In Progress,,4.0,Yes
+550,1190,Onboarding,2018-10-06,2018-11-05,2018-10-18,Completed,99.0,4.0,No
+551,1190,Compliance & Ethics,2018-09-30,2018-11-29,2018-10-16,Completed,73.0,3.0,No
+552,1190,Leadership Essentials,2019-02-04,2019-05-05,2019-02-20,Completed,90.0,8.0,No
+553,1191,Onboarding,2019-06-30,2019-07-30,2019-08-20,Completed,92.0,4.0,No
+554,1191,Compliance & Ethics,2019-07-31,2019-09-29,2019-09-17,Completed,85.0,3.0,No
+555,1191,Technical Skills,2019-12-28,2020-03-27,2020-01-30,Completed,67.0,12.0,No
+556,1192,Onboarding,2019-11-05,2019-12-05,2019-11-19,Completed,80.0,4.0,No
+557,1192,Compliance & Ethics,2019-09-26,2019-11-25,2019-11-21,Completed,83.0,3.0,No
+558,1192,Technical Skills,2019-11-27,2020-02-25,2020-02-29,Completed,79.0,12.0,No
+559,1193,Onboarding,2017-05-06,2017-06-05,2017-05-09,Completed,76.0,4.0,No
+560,1193,Compliance & Ethics,2017-05-31,2017-07-30,2017-06-20,Completed,71.0,3.0,No
+561,1193,Customer Service Excellence,2017-07-20,2017-09-18,2017-09-01,Completed,77.0,6.0,No
+562,1194,Onboarding,2020-08-10,2020-09-09,2020-09-06,Completed,75.0,4.0,No
+563,1194,Compliance & Ethics,2020-07-14,2020-09-12,2020-08-23,Completed,82.0,3.0,No
+564,1194,Leadership Essentials,2020-09-27,2020-12-26,,Not Started,,0.0,No
+565,1195,Onboarding,2019-08-20,2019-09-19,2019-08-29,Completed,80.0,4.0,No
+566,1195,Compliance & Ethics,2019-08-14,2019-10-13,2019-10-14,Completed,70.0,3.0,No
+567,1195,Customer Service Excellence,2020-01-13,2020-03-13,2020-02-15,Completed,88.0,6.0,No
+568,1196,Onboarding,2017-07-17,2017-08-16,2017-09-08,Completed,78.0,4.0,No
+569,1196,Compliance & Ethics,2017-07-17,2017-09-15,2017-08-26,Completed,64.0,3.0,No
+570,1196,Technical Skills,2017-12-24,2018-03-24,2018-03-16,Completed,81.0,12.0,No
+571,1197,Onboarding,2018-12-13,2019-01-12,2018-12-22,Completed,94.0,4.0,No
+572,1197,Compliance & Ethics,2018-12-16,2019-02-14,2019-02-28,Completed,91.0,3.0,No
+573,1197,Customer Service Excellence,2019-06-07,2019-08-06,2019-08-22,Completed,85.0,6.0,No
+574,1198,Onboarding,2018-01-13,2018-02-12,2018-03-03,Completed,83.0,4.0,No
+575,1198,Compliance & Ethics,2018-01-22,2018-03-23,2018-04-02,Completed,86.0,3.0,No
+576,1198,Leadership Essentials,2018-03-30,2018-06-28,2018-05-01,Completed,76.0,8.0,No
+577,1198,Technical Skills,2018-02-24,2018-05-25,2018-04-04,Completed,80.0,12.0,No
+578,1199,Onboarding,2018-01-10,2018-02-09,2018-02-07,Completed,82.0,4.0,No
+579,1199,Compliance & Ethics,2017-12-12,2018-02-10,2018-02-09,Completed,89.0,3.0,No
+580,1199,Technical Skills,2018-05-11,2018-08-09,2018-06-06,Completed,77.0,12.0,No
+581,1200,Onboarding,2017-03-02,2017-04-01,2017-03-11,Completed,79.0,4.0,No
+582,1200,Compliance & Ethics,2017-02-07,2017-04-08,,In Progress,,1.1,Yes
+583,1200,Customer Service Excellence,2017-03-08,2017-05-07,2017-03-15,Completed,69.0,6.0,No
+584,1201,Onboarding,2020-10-14,2020-11-13,2020-11-22,Completed,87.0,4.0,No
+585,1201,Compliance & Ethics,2020-09-28,2020-11-27,2020-10-01,Completed,75.0,3.0,No
+586,1201,Customer Service Excellence,2020-11-21,2021-01-20,,Not Started,,0.0,No
+587,1202,Onboarding,2018-10-06,2018-11-05,2018-11-17,Completed,100.0,4.0,No
+588,1202,Compliance & Ethics,2018-10-11,2018-12-10,2018-12-25,Completed,85.0,3.0,No
+589,1202,Technical Skills,2019-02-04,2019-05-05,,In Progress,,7.4,Yes
+590,1203,Onboarding,2018-01-13,2018-02-12,2018-02-24,Completed,77.0,4.0,No
+591,1203,Compliance & Ethics,2018-02-04,2018-04-05,2018-03-08,Completed,78.0,3.0,No
+592,1203,Customer Service Excellence,2018-02-18,2018-04-19,2018-03-12,Completed,73.0,6.0,No
+593,1204,Onboarding,2019-08-07,2019-09-06,2019-09-26,Completed,92.0,4.0,No
+594,1204,Compliance & Ethics,2019-08-26,2019-10-25,2019-10-24,Completed,82.0,3.0,No
+595,1204,Leadership Essentials,2019-11-02,2020-01-31,,Not Started,,0.0,Yes
+596,1204,Technical Skills,2019-11-01,2020-01-30,2020-02-03,Completed,84.0,12.0,No
+597,1205,Onboarding,2018-10-09,2018-11-08,2018-10-14,Completed,91.0,4.0,No
+598,1205,Compliance & Ethics,2018-09-02,2018-11-01,2018-09-27,Completed,68.0,3.0,No
+599,1205,Leadership Essentials,2019-01-06,2019-04-06,,Not Started,,0.0,Yes
+600,1205,Technical Skills,2018-12-02,2019-03-02,2019-01-05,Completed,59.0,12.0,No
+601,1206,Onboarding,2020-07-09,2020-08-08,2020-07-16,Completed,74.0,4.0,No
+602,1206,Compliance & Ethics,2020-06-29,2020-08-28,2020-09-03,Completed,66.0,3.0,No
+603,1206,Customer Service Excellence,2020-09-03,2020-11-02,2020-09-23,Completed,82.0,6.0,No
+604,1207,Onboarding,2019-08-23,2019-09-22,2019-10-05,Completed,92.0,4.0,No
+605,1207,Compliance & Ethics,2019-07-31,2019-09-29,2019-10-01,Completed,73.0,3.0,No
+606,1208,Onboarding,2018-05-10,2018-06-09,2018-05-23,Completed,89.0,4.0,No
+607,1208,Compliance & Ethics,2018-05-15,2018-07-14,2018-06-08,Completed,81.0,3.0,No
+608,1208,Customer Service Excellence,2018-09-27,2018-11-26,2018-10-27,Completed,78.0,6.0,No
+609,1209,Onboarding,2018-02-06,2018-03-08,2018-03-08,Completed,92.0,4.0,No
+610,1209,Compliance & Ethics,2018-01-21,2018-03-22,2018-04-13,Completed,74.0,3.0,No
+611,1209,Customer Service Excellence,2018-05-10,2018-07-09,2018-07-22,Completed,86.0,6.0,No
+612,1210,Onboarding,2020-11-24,2020-12-24,2020-11-27,Completed,81.0,4.0,No
+613,1210,Compliance & Ethics,2020-11-25,2021-01-24,,In Progress,,1.6,No
+614,1211,Onboarding,2019-10-19,2019-11-18,2019-11-14,Completed,75.0,4.0,No
+615,1211,Compliance & Ethics,2019-10-14,2019-12-13,2019-11-12,Completed,74.0,3.0,No
+616,1212,Onboarding,2020-02-05,2020-03-06,2020-03-07,Completed,93.0,4.0,No
+617,1212,Compliance & Ethics,2020-01-28,2020-03-28,2020-03-08,Completed,72.0,3.0,No
+618,1212,Customer Service Excellence,2020-07-09,2020-09-07,,Not Started,,0.0,No
+619,1213,Onboarding,2017-08-16,2017-09-15,2017-09-06,Completed,95.0,4.0,No
+620,1213,Compliance & Ethics,2017-08-18,2017-10-17,2017-10-08,Completed,85.0,3.0,No
+621,1213,Leadership Essentials,2018-01-15,2018-04-15,2018-02-13,Completed,85.0,8.0,No
+622,1213,Technical Skills,2017-12-09,2018-03-09,,Not Started,,0.0,Yes
+623,1214,Onboarding,2019-04-25,2019-05-25,2019-06-02,Completed,86.0,4.0,No
+624,1214,Compliance & Ethics,2019-05-03,2019-07-02,2019-05-10,Completed,81.0,3.0,No
+625,1214,Customer Service Excellence,2019-08-04,2019-10-03,2019-08-14,Completed,74.0,6.0,No
+626,1215,Onboarding,2018-05-29,2018-06-28,2018-07-18,Completed,100.0,4.0,No
+627,1215,Compliance & Ethics,2018-05-10,2018-07-09,2018-06-13,Completed,72.0,3.0,No
+628,1215,Customer Service Excellence,2018-11-02,2019-01-01,2018-11-24,Completed,77.0,6.0,No
+629,1216,Onboarding,2017-12-09,2018-01-08,2017-12-19,Completed,76.0,4.0,No
+630,1216,Compliance & Ethics,2017-12-10,2018-02-08,2018-02-11,Completed,61.0,3.0,No
+631,1216,Technical Skills,2018-03-15,2018-06-13,2018-06-18,Completed,74.0,12.0,No
+632,1217,Onboarding,2018-10-15,2018-11-14,2018-11-12,Completed,83.0,4.0,No
+633,1217,Compliance & Ethics,2018-11-15,2019-01-14,2019-01-24,Completed,73.0,3.0,No
+634,1217,Technical Skills,2019-02-05,2019-05-06,2019-04-15,Completed,74.0,12.0,No
+635,1218,Onboarding,2019-12-10,2020-01-09,2019-12-29,Completed,90.0,4.0,No
+636,1218,Compliance & Ethics,2019-12-04,2020-02-02,2020-01-21,Completed,88.0,3.0,No
+637,1219,Onboarding,2017-05-18,2017-06-17,2017-06-06,Completed,84.0,4.0,No
+638,1219,Compliance & Ethics,2017-05-25,2017-07-24,2017-08-17,Completed,75.0,3.0,No
+639,1219,Customer Service Excellence,2017-09-17,2017-11-16,2017-11-06,Completed,86.0,6.0,No
+640,1220,Onboarding,2018-10-02,2018-11-01,2018-11-13,Completed,90.0,4.0,No
+641,1220,Compliance & Ethics,2018-10-11,2018-12-10,2018-11-04,Completed,86.0,3.0,No
+642,1220,Customer Service Excellence,2019-03-23,2019-05-22,2019-04-29,Completed,78.0,6.0,No
+643,1221,Onboarding,2019-11-02,2019-12-02,2019-11-24,Completed,100.0,4.0,No
+644,1221,Compliance & Ethics,2019-11-08,2020-01-07,2020-01-14,Completed,89.0,3.0,No
+645,1221,Customer Service Excellence,2020-03-29,2020-05-28,,In Progress,,3.2,No
+646,1222,Onboarding,2017-11-25,2017-12-25,,In Progress,,2.6,Yes
+647,1222,Compliance & Ethics,2017-11-26,2018-01-25,2018-01-19,Completed,73.0,3.0,No
+648,1222,Leadership Essentials,2018-04-18,2018-07-17,2018-05-06,Completed,87.0,8.0,No
+649,1223,Onboarding,2018-07-16,2018-08-15,2018-08-27,Completed,87.0,4.0,No
+650,1223,Compliance & Ethics,2018-07-15,2018-09-13,2018-07-29,Completed,85.0,3.0,No
+651,1223,Customer Service Excellence,2018-12-13,2019-02-11,2019-01-04,Completed,89.0,6.0,No
+652,1224,Onboarding,2018-08-14,2018-09-13,2018-10-05,Completed,86.0,4.0,No
+653,1224,Compliance & Ethics,2018-08-04,2018-10-03,2018-09-23,Completed,86.0,3.0,No
+654,1224,Customer Service Excellence,2018-10-06,2018-12-05,2018-11-11,Completed,77.0,6.0,No
+655,1225,Onboarding,2017-08-10,2017-09-09,2017-09-11,Completed,97.0,4.0,No
+656,1225,Compliance & Ethics,2017-07-13,2017-09-11,,In Progress,,1.7,Yes
+657,1225,Leadership Essentials,2017-11-05,2018-02-03,2017-12-26,Completed,78.0,8.0,No
+658,1226,Onboarding,2020-12-10,2021-01-09,2020-12-21,Completed,95.0,4.0,No
+659,1226,Compliance & Ethics,2020-11-13,2021-01-12,2020-12-23,Completed,89.0,3.0,No
+660,1227,Onboarding,2019-05-25,2019-06-24,,Not Started,,0.0,Yes
+661,1227,Compliance & Ethics,2019-06-13,2019-08-12,,Not Started,,0.0,Yes
+662,1227,Customer Service Excellence,2019-07-30,2019-09-28,2019-09-19,Completed,74.0,6.0,No
+663,1228,Onboarding,2017-03-21,2017-04-20,2017-04-25,Completed,92.0,4.0,No
+664,1228,Compliance & Ethics,2017-04-23,2017-06-22,2017-06-14,Completed,80.0,3.0,No
+665,1228,Customer Service Excellence,2017-05-05,2017-07-04,2017-06-28,Completed,87.0,6.0,No
+666,1229,Onboarding,2020-06-28,2020-07-28,2020-07-22,Completed,70.0,4.0,No
+667,1229,Compliance & Ethics,2020-06-17,2020-08-16,2020-08-10,Completed,72.0,3.0,No
+668,1230,Onboarding,2020-06-17,2020-07-17,2020-08-08,Completed,87.0,4.0,No
+669,1230,Compliance & Ethics,2020-06-13,2020-08-12,2020-09-05,Completed,86.0,3.0,No
+670,1230,Technical Skills,2020-11-23,2021-02-21,,In Progress,,3.8,No
+671,1231,Onboarding,2017-02-11,2017-03-13,2017-02-23,Completed,73.0,4.0,No
+672,1231,Compliance & Ethics,2017-03-04,2017-05-03,,In Progress,,1.6,Yes
+673,1231,Technical Skills,2017-06-14,2017-09-12,2017-06-19,Completed,91.0,12.0,No
+674,1232,Onboarding,2019-05-11,2019-06-10,2019-06-18,Completed,68.0,4.0,No
+675,1232,Compliance & Ethics,2019-05-19,2019-07-18,2019-06-08,Completed,92.0,3.0,No
+676,1232,Customer Service Excellence,2019-09-22,2019-11-21,2019-10-11,Completed,79.0,6.0,No
+677,1233,Onboarding,2017-04-06,2017-05-06,2017-05-19,Completed,74.0,4.0,No
+678,1233,Compliance & Ethics,2017-04-27,2017-06-26,2017-05-28,Completed,73.0,3.0,No
+679,1233,Customer Service Excellence,2017-10-08,2017-12-07,2017-10-20,Completed,79.0,6.0,No
+680,1234,Onboarding,2020-07-31,2020-08-30,2020-08-08,Completed,84.0,4.0,No
+681,1234,Compliance & Ethics,2020-08-09,2020-10-08,2020-10-11,Completed,80.0,3.0,No
+682,1234,Customer Service Excellence,2020-09-04,2020-11-03,2020-09-27,Completed,75.0,6.0,No
+683,1235,Onboarding,2019-05-31,2019-06-30,2019-06-20,Completed,81.0,4.0,No
+684,1235,Compliance & Ethics,2019-06-14,2019-08-13,2019-06-25,Completed,88.0,3.0,No
+685,1235,Customer Service Excellence,2019-06-29,2019-08-28,2019-08-24,Completed,95.0,6.0,No
+686,1236,Onboarding,2019-07-22,2019-08-21,2019-09-08,Completed,80.0,4.0,No
+687,1236,Compliance & Ethics,2019-06-21,2019-08-20,2019-06-25,Completed,81.0,3.0,No
+688,1236,Leadership Essentials,2019-07-21,2019-10-19,2019-10-14,Completed,80.0,8.0,No
+689,1236,Technical Skills,2019-09-24,2019-12-23,2019-11-24,Completed,72.0,12.0,No
+690,1237,Onboarding,2017-04-09,2017-05-09,,In Progress,,2.1,Yes
+691,1237,Compliance & Ethics,2017-04-27,2017-06-26,2017-07-11,Completed,68.0,3.0,No
+692,1237,Customer Service Excellence,2017-08-03,2017-10-02,2017-10-14,Completed,68.0,6.0,No
+693,1238,Onboarding,2020-11-06,2020-12-06,2020-12-09,Completed,79.0,4.0,No
+694,1238,Compliance & Ethics,2020-11-08,2021-01-07,,In Progress,,1.3,No
+695,1239,Onboarding,2017-07-10,2017-08-09,2017-08-16,Completed,90.0,4.0,No
+696,1239,Compliance & Ethics,2017-06-10,2017-08-09,2017-06-20,Completed,87.0,3.0,No
+697,1239,Customer Service Excellence,2017-10-31,2017-12-30,2018-01-04,Completed,100.0,6.0,No
+698,1240,Onboarding,2017-04-12,2017-05-12,2017-04-23,Completed,86.0,4.0,No
+699,1240,Compliance & Ethics,2017-05-01,2017-06-30,2017-07-08,Completed,81.0,3.0,No
+700,1240,Technical Skills,2017-09-04,2017-12-03,2017-11-16,Completed,94.0,12.0,No
+701,1241,Onboarding,2017-02-22,2017-03-24,2017-03-10,Completed,88.0,4.0,No
+702,1241,Compliance & Ethics,2017-01-30,2017-03-31,2017-03-21,Completed,81.0,3.0,No
+703,1241,Technical Skills,2017-04-20,2017-07-19,2017-07-31,Completed,88.0,12.0,No
+704,1242,Onboarding,2019-03-07,2019-04-06,2019-03-29,Completed,94.0,4.0,No
+705,1242,Compliance & Ethics,2019-02-09,2019-04-10,2019-03-28,Completed,80.0,3.0,No
+706,1242,Leadership Essentials,2019-04-28,2019-07-27,2019-07-13,Completed,80.0,8.0,No
+707,1243,Onboarding,2017-03-07,2017-04-06,2017-04-17,Completed,81.0,4.0,No
+708,1243,Compliance & Ethics,2017-02-25,2017-04-26,2017-05-04,Completed,71.0,3.0,No
+709,1243,Technical Skills,2017-06-21,2017-09-19,,In Progress,,3.3,Yes
+710,1244,Onboarding,2020-02-28,2020-03-29,2020-04-20,Completed,59.0,4.0,No
+711,1244,Compliance & Ethics,2020-03-16,2020-05-15,2020-05-19,Completed,86.0,3.0,No
+712,1244,Customer Service Excellence,2020-03-21,2020-05-20,2020-04-09,Completed,77.0,6.0,No
+713,1245,Onboarding,2019-03-18,2019-04-17,2019-04-06,Completed,95.0,4.0,No
+714,1245,Compliance & Ethics,2019-03-06,2019-05-05,2019-03-28,Completed,73.0,3.0,No
+715,1245,Technical Skills,2019-05-12,2019-08-10,2019-06-01,Completed,84.0,12.0,No
+716,1246,Onboarding,2017-07-10,2017-08-09,,In Progress,,1.9,Yes
+717,1246,Compliance & Ethics,2017-08-09,2017-10-08,2017-10-27,Completed,72.0,3.0,No
+718,1247,Onboarding,2017-02-01,2017-03-03,2017-02-06,Completed,91.0,4.0,No
+719,1247,Compliance & Ethics,2017-01-23,2017-03-24,2017-02-16,Completed,86.0,3.0,No
+720,1247,Customer Service Excellence,2017-07-18,2017-09-16,2017-09-06,Completed,99.0,6.0,No
+721,1248,Onboarding,2017-06-12,2017-07-12,2017-06-20,Completed,84.0,4.0,No
+722,1248,Compliance & Ethics,2017-06-20,2017-08-19,2017-06-24,Completed,67.0,3.0,No
+723,1248,Leadership Essentials,2017-07-13,2017-10-11,2017-09-17,Completed,67.0,8.0,No
+724,1248,Customer Service Excellence,2017-09-23,2017-11-22,2017-12-04,Completed,82.0,6.0,No
+725,1249,Onboarding,2018-06-23,2018-07-23,2018-07-19,Completed,77.0,4.0,No
+726,1249,Compliance & Ethics,2018-06-05,2018-08-04,2018-08-22,Completed,81.0,3.0,No
+727,1250,Onboarding,2019-04-21,2019-05-21,2019-04-27,Completed,79.0,4.0,No
+728,1250,Compliance & Ethics,2019-05-04,2019-07-03,2019-06-17,Completed,87.0,3.0,No
+729,1251,Onboarding,2017-08-15,2017-09-14,2017-09-23,Completed,75.0,4.0,No
+730,1251,Compliance & Ethics,2017-09-02,2017-11-01,2017-09-25,Completed,76.0,3.0,No
+731,1251,Technical Skills,2017-10-07,2018-01-05,,In Progress,,2.4,Yes

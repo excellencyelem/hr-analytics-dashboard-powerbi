@@ -1,0 +1,252 @@
+EmployeeID,EmployeeName,Gender,DateOfBirth,Age,AgeRange,Department,Position,ContractType,HireDate,TermDate,Status,PerformanceScore,AnnualSalary
+1001,Maya Martinez,F,1982-04-09,38,30-49,Production,Production Technician,Permanent,2018-02-20,2019-11-22,Terminated,3.7,43900
+1002,Sophia Young,F,1998-10-31,22,<30,Human Resources,HR Manager,Contract Temp,2020-06-14,,Active,4.2,82700
+1003,Ethan Martinez,M,1997-07-02,23,<30,Sales,Customer Service,Permanent,2020-07-03,,Active,4.2,39100
+1004,Emma Ali,F,1975-09-07,45,30-49,Sales,Sales Representative,Permanent,2019-01-01,2020-12-26,Terminated,3.6,42900
+1005,Oliver Ali,M,1958-03-06,62,50+,IT/IS,IT Support,Contract Temp,2020-09-22,,Active,4.2,51200
+1006,William Williams,M,1967-04-29,53,50+,Sales,Customer Service,Permanent,2020-06-04,,Active,4.0,34000
+1007,Mateo Khan,M,1983-05-25,37,30-49,Sales,Marketing Manager,Permanent,2018-10-15,,Active,3.0,97500
+1008,Layla Young,F,1968-10-19,52,50+,Sales,Customer Service,Contract Temp,2017-04-28,2018-04-25,Terminated,2.8,43200
+1009,James White,M,1992-11-16,28,<30,Software Engineering,Senior Software Engineer,Contract Temp,2019-04-08,,Active,4.1,121900
+1010,Lucas Williams,M,1986-02-01,34,30-49,Software Engineering,Software Engineer,Contract Temp,2019-04-23,2020-04-15,Terminated,3.6,85000
+1011,Kofi Brown,M,1968-01-13,52,50+,Admin Offices,Accountant,Contract Temp,2018-06-09,2020-08-23,Terminated,3.3,70600
+1012,Emma Garcia,F,1990-07-21,30,30-49,IT/IS,Business Analyst,Permanent,2017-05-05,2018-02-03,Terminated,1.9,83000
+1013,Grace Patel,F,1996-07-18,24,<30,Production,Production Technician,Contract Temp,2019-07-16,,Active,4.6,39100
+1014,Leo Hernandez,M,1996-07-15,24,<30,Human Resources,HR Personnel,Contract Temp,2017-09-27,,Active,3.7,51100
+1015,Aria Martin,F,1973-08-17,47,30-49,Production,Quality Inspector,Contract Temp,2020-09-30,,Active,2.0,40200
+1016,Layla Mensah,F,1984-02-13,36,30-49,Production,Production Technician,Contract Temp,2017-03-18,2019-09-23,Terminated,3.9,35200
+1017,Elijah Johnson,M,1996-10-27,24,<30,Production,Production Manager,Permanent,2017-03-01,,Active,3.7,104700
+1018,Adam Walker,M,1964-03-08,56,50+,Sales,Marketing Specialist,Contract Temp,2019-11-08,2020-02-25,Terminated,4.1,54800
+1019,Victor Ali,M,1996-08-13,24,<30,Sales,Sales Manager,Contract Temp,2017-11-16,,Active,1.9,86700
+1020,Daniel Walker,M,1996-01-03,24,<30,IT/IS,IT Manager,Contract Temp,2017-03-22,,Active,3.2,115700
+1021,Hugo White,M,1993-06-19,27,<30,IT/IS,BI Consultant,Contract Temp,2018-07-26,,Active,5.0,86300
+1022,Noah Rossi,M,1962-08-08,58,50+,Sales,Sales Representative,Permanent,2020-01-10,2020-08-14,Terminated,2.3,47800
+1023,Henry Okafor,M,1963-02-27,57,50+,Sales,Customer Service,Permanent,2017-04-16,2018-12-09,Terminated,2.5,37500
+1024,Hugo Hernandez,M,1988-06-13,32,30-49,Sales,Sales Representative,Permanent,2017-05-21,,Active,3.9,49400
+1025,Hannah Khan,F,1987-01-25,33,30-49,Human Resources,HR Personnel,Contract Temp,2019-07-25,2020-07-16,Terminated,3.7,44700
+1026,Aisha Okafor,F,1994-08-24,26,<30,Executive Office,Executive Assistant,Contract Temp,2020-08-06,,Active,3.9,65800
+1027,Daniel Khan,M,1998-06-23,22,<30,Sales,Customer Service,Contract Temp,2018-02-04,,Active,3.4,29000
+1028,Isabella Martin,F,1997-08-02,23,<30,Executive Office,Director,Permanent,2017-05-05,,Active,2.6,160800
+1029,William Silva,M,1980-02-06,40,30-49,Admin Offices,Administrative Assistant,Contract Temp,2017-01-10,,Active,2.6,37500
+1030,Elijah Brown,M,1995-02-19,25,<30,Production,Production Technician,Permanent,2017-07-10,,Active,3.2,37800
+1031,Abigail Martinez,F,1966-01-21,54,50+,Production,Production Technician,Permanent,2017-05-06,,Active,5.0,36800
+1032,Jack Rodriguez,M,1967-09-13,53,50+,Sales,Sales Representative,Permanent,2019-12-06,2020-08-24,Terminated,3.5,67900
+1033,Layla Jones,F,1993-05-29,27,<30,Human Resources,HR Personnel,Permanent,2017-02-06,,Active,2.4,53600
+1034,Mia Kim,F,1999-09-10,21,<30,IT/IS,Business Analyst,Contract Temp,2018-02-14,,Active,3.3,83000
+1035,Ava Ali,F,1995-01-23,25,<30,Sales,Customer Service,Contract Temp,2019-07-12,,Active,3.0,34800
+1036,Sara Brown,F,1963-07-30,57,50+,IT/IS,IT Manager,Contract Temp,2018-04-29,2019-08-31,Terminated,3.7,96000
+1037,Lucia Anderson,F,1985-07-02,35,30-49,IT/IS,Business Analyst,Permanent,2017-10-20,,Active,3.4,71100
+1038,Leo Martin,M,1994-02-16,26,<30,Sales,Customer Service,Contract Temp,2019-10-18,,Active,4.0,31300
+1039,Kofi Kim,M,1961-09-01,59,50+,Production,Production Manager,Contract Temp,2019-12-25,2020-03-26,Terminated,2.9,85800
+1040,Ella Patel,F,1999-08-20,21,<30,Admin Offices,Accountant,Permanent,2019-05-30,2020-03-14,Terminated,3.2,73300
+1041,Maya Anderson,F,1970-05-21,50,50+,Production,Production Technician,Permanent,2017-09-24,2019-02-10,Terminated,4.3,42200
+1042,Lucas Walker,M,1982-12-21,38,30-49,Production,Production Technician,Contract Temp,2017-06-18,,Active,3.1,37800
+1043,Abigail Thompson,F,1961-02-04,59,50+,IT/IS,IT Support,Contract Temp,2020-05-06,2020-07-17,Terminated,3.0,56500
+1044,Fatima Rodriguez,F,1970-07-14,50,50+,Production,Production Technician,Contract Temp,2018-12-20,2019-11-10,Terminated,3.3,45600
+1045,Lily Khan,F,1992-02-08,28,<30,Sales,Customer Service,Permanent,2017-04-04,,Active,4.1,38200
+1046,Adam Williams,M,1994-02-07,26,<30,Production,Production Technician,Permanent,2018-09-02,,Active,4.6,39100
+1047,Victor Harris,M,1996-12-07,24,<30,Admin Offices,Administrative Assistant,Contract Temp,2019-12-04,,Active,3.5,32500
+1048,Aisha White,F,1998-02-25,22,<30,Sales,Marketing Manager,Contract Temp,2020-09-05,,Active,3.4,107300
+1049,Isabella Lee,F,1997-07-27,23,<30,IT/IS,Business Analyst,Contract Temp,2017-11-08,,Active,3.9,60200
+1050,Benjamin Silva,M,1990-11-17,30,30-49,Sales,Customer Service,Permanent,2020-10-14,2020-12-30,Terminated,5.0,37600
+1051,Hannah Miller,F,1970-03-20,50,50+,IT/IS,Business Analyst,Contract Temp,2017-01-22,2018-03-31,Terminated,3.1,73900
+1052,Henry Mensah,M,1996-11-06,24,<30,Sales,Customer Service,Permanent,2018-07-15,,Active,2.5,42500
+1053,Sara Harris,F,1994-02-12,26,<30,Admin Offices,Office Manager,Permanent,2018-03-10,,Active,3.5,69400
+1054,Abigail Patel,F,1999-08-21,21,<30,Human Resources,HR Manager,Contract Temp,2017-02-06,,Active,4.2,86900
+1055,Hugo Clark,M,1967-02-16,53,50+,Production,Production Technician,Permanent,2017-12-25,,Active,4.5,38700
+1056,Ava Jones,F,1997-01-26,23,<30,Sales,Sales Manager,Permanent,2018-06-02,,Active,4.2,109300
+1057,Aria Wilson,F,1995-12-10,25,<30,IT/IS,Business Analyst,Contract Temp,2020-04-13,,Active,4.6,60700
+1058,Grace Jackson,F,1995-09-09,25,<30,Production,Production Technician,Contract Temp,2018-07-09,2019-11-09,Terminated,3.1,44000
+1059,Abigail Nguyen,F,1996-08-13,24,<30,Sales,Customer Service,Permanent,2020-02-11,,Active,3.8,35800
+1060,Lily Rossi,F,1963-03-20,57,50+,Executive Office,Executive Assistant,Permanent,2019-12-17,,Active,3.3,51800
+1061,Benjamin Davis,M,1973-02-05,47,30-49,Human Resources,HR Personnel,Permanent,2018-06-29,,Active,4.3,48900
+1062,Ella Mensah,F,1981-12-28,39,30-49,Sales,Marketing Specialist,Contract Temp,2019-03-23,2020-09-10,Terminated,3.9,61300
+1063,David Lewis,M,1998-05-14,22,<30,Sales,Sales Representative,Contract Temp,2017-11-15,,Active,3.0,52900
+1064,Isabella Thompson,F,1982-08-30,38,30-49,Sales,Customer Service,Permanent,2017-01-14,,Active,2.9,44300
+1065,Isabella Young,F,1991-05-22,29,<30,Sales,Customer Service,Permanent,2019-01-15,,Active,4.2,43400
+1066,Lucas Rossi,M,1960-04-13,60,50+,Human Resources,HR Personnel,Permanent,2019-01-17,,Active,2.8,42600
+1067,Emma Khan,F,1990-01-26,30,30-49,Sales,Sales Representative,Permanent,2017-01-22,,Active,3.9,56000
+1068,Fatima White,F,1997-12-28,23,<30,Sales,Customer Service,Contract Temp,2018-12-01,,Active,3.4,35600
+1069,Mia Mensah,F,1996-07-06,24,<30,Sales,Customer Service,Permanent,2018-01-24,,Active,4.2,31200
+1070,Elijah Mensah,M,1978-02-16,42,30-49,Production,Production Technician,Permanent,2019-04-15,,Active,4.5,47600
+1071,Ethan Khan,M,1996-05-12,24,<30,Production,Production Technician,Contract Temp,2018-09-16,,Active,4.2,47200
+1072,Zoe Garcia,F,1998-05-22,22,<30,Sales,Customer Service,Contract Temp,2018-12-11,,Active,3.9,37300
+1073,Lucia Silva,F,1988-10-05,32,30-49,IT/IS,IT Support,Contract Temp,2018-07-18,,Active,4.4,56100
+1074,Daniel Martin,M,1985-03-13,35,30-49,Sales,Customer Service,Permanent,2018-06-26,,Active,3.5,34100
+1075,Oliver Brown,M,1993-09-22,27,<30,Sales,Marketing Specialist,Contract Temp,2019-05-23,,Active,2.8,64500
+1076,Victor Khan,M,1975-08-12,45,30-49,IT/IS,Business Analyst,Contract Temp,2019-06-12,2019-11-17,Terminated,3.0,64400
+1077,William Lopez,M,1987-12-23,33,30-49,Sales,Customer Service,Permanent,2018-11-11,,Active,4.0,36800
+1078,Sara Kim,F,1991-12-23,29,<30,Admin Offices,Administrative Assistant,Permanent,2017-08-31,,Active,4.3,32600
+1079,James Rossi,M,1998-01-24,22,<30,Sales,Customer Service,Permanent,2017-05-10,,Active,3.2,37700
+1080,Aisha Hernandez,F,1989-07-16,31,30-49,Production,Quality Inspector,Contract Temp,2019-05-13,,Active,3.6,39800
+1081,Priya Kim,F,1964-08-13,56,50+,Admin Offices,Office Manager,Contract Temp,2019-07-05,,Active,2.4,83700
+1082,Evelyn Jones,F,1966-02-03,54,50+,Sales,Marketing Specialist,Permanent,2017-02-16,,Active,5.0,55900
+1083,Theodore Anderson,M,1968-10-08,52,50+,Sales,Customer Service,Permanent,2017-08-15,,Active,3.5,31100
+1084,Raj Miller,M,1975-09-03,45,30-49,Sales,Marketing Specialist,Contract Temp,2018-08-14,,Active,4.2,50700
+1085,David Miller,M,1982-10-28,38,30-49,Sales,Customer Service,Permanent,2017-10-08,2020-02-24,Terminated,3.4,31200
+1086,Samuel Thompson,M,1972-07-08,48,30-49,Sales,Sales Manager,Permanent,2019-02-09,2020-04-16,Terminated,3.5,95300
+1087,Lucia Brown,F,1991-06-27,29,<30,Production,Production Technician,Contract Temp,2017-04-12,,Active,4.4,39600
+1088,Hugo Harris,M,1990-08-12,30,30-49,Sales,Customer Service,Contract Temp,2017-12-22,2018-04-30,Terminated,4.6,38800
+1089,Adam Smith,M,1976-06-20,44,30-49,Production,Production Technician,Permanent,2020-01-19,2020-09-07,Terminated,3.4,40600
+1090,Olivia Patel,F,1983-10-28,37,30-49,Software Engineering,Senior Software Engineer,Permanent,2017-09-19,,Active,3.3,150200
+1091,Jack Martin,M,1997-08-21,23,<30,IT/IS,BI Consultant,Contract Temp,2017-11-26,,Active,4.9,83900
+1092,Jack Walker,M,1974-09-15,46,30-49,Sales,Sales Manager,Contract Temp,2017-04-21,2018-09-11,Terminated,4.3,113600
+1093,Leo Jackson,M,1992-01-17,28,<30,Software Engineering,Software Engineer,Permanent,2017-05-16,,Active,4.0,107800
+1094,Grace Thompson,F,1975-03-20,45,30-49,Sales,Customer Service,Contract Temp,2017-09-26,2019-06-03,Terminated,2.4,30200
+1095,Mia Thomas,F,1999-08-17,21,<30,Production,Production Manager,Contract Temp,2017-05-22,,Active,2.0,101800
+1096,Henry White,M,1994-02-10,26,<30,Sales,Customer Service,Contract Temp,2017-09-25,,Active,2.6,30600
+1097,Elijah Taylor,M,1999-04-17,21,<30,Sales,Marketing Manager,Permanent,2017-04-14,,Active,4.0,111500
+1098,Maya Miller,F,1982-09-16,38,30-49,Sales,Customer Service,Contract Temp,2018-09-23,,Active,3.0,34100
+1099,Daniel Patel,M,1982-02-23,38,30-49,Sales,Customer Service,Contract Temp,2019-10-15,,Active,3.7,33200
+1100,Mateo White,M,1988-06-03,32,30-49,Sales,Customer Service,Permanent,2018-05-20,2018-11-10,Terminated,2.8,29200
+1101,Henry Nguyen,M,1989-03-17,31,30-49,Sales,Marketing Specialist,Permanent,2017-06-25,,Active,2.8,65400
+1102,Amelia Martinez,F,1966-03-26,54,50+,IT/IS,BI Consultant,Contract Temp,2018-06-13,,Active,4.3,70300
+1103,Evelyn Taylor,F,1993-03-05,27,<30,Sales,Marketing Specialist,Contract Temp,2020-06-19,,Active,2.1,63800
+1104,Henry Thomas,M,1988-02-17,32,30-49,Sales,Customer Service,Contract Temp,2019-04-25,2019-10-04,Terminated,4.0,33200
+1105,David Martinez,M,1989-05-14,31,30-49,Sales,Customer Service,Permanent,2017-11-11,2019-02-15,Terminated,3.7,43800
+1106,Omar Lewis,M,1991-06-22,29,<30,Production,Quality Inspector,Permanent,2017-07-01,,Active,2.3,55000
+1107,Aisha Khan,F,1981-11-28,39,30-49,Sales,Customer Service,Contract Temp,2017-08-12,2019-03-14,Terminated,3.3,35800
+1108,Emma Harris,F,1978-06-24,42,30-49,Sales,Customer Service,Contract Temp,2017-10-05,,Active,4.0,34900
+1109,Kofi White,M,1977-09-18,43,30-49,Admin Offices,Accountant,Permanent,2018-06-14,2019-12-21,Terminated,2.7,52700
+1110,Maya Williams,F,1985-11-06,35,30-49,Sales,Sales Representative,Contract Temp,2018-03-24,2018-11-26,Terminated,2.9,66200
+1111,Lucas Garcia,M,1994-05-27,26,<30,Sales,Customer Service,Contract Temp,2017-02-13,,Active,3.5,38300
+1112,Ella Anderson,F,1984-03-19,36,30-49,Software Engineering,Software Engineer,Contract Temp,2018-08-18,2020-11-12,Terminated,2.8,98300
+1113,William Davis,M,1998-10-07,22,<30,Sales,Sales Representative,Permanent,2018-03-03,,Active,3.1,68500
+1114,Olivia Khan,F,1967-09-28,53,50+,Sales,Marketing Specialist,Permanent,2017-05-28,,Active,3.2,49800
+1115,William Patel,M,1990-10-08,30,30-49,Sales,Customer Service,Contract Temp,2019-03-06,,Active,3.5,43500
+1116,Lucas Hall,M,1995-12-17,25,<30,Software Engineering,Software Engineer,Permanent,2017-02-21,,Active,2.5,95600
+1117,Benjamin Mensah,M,1966-12-26,54,50+,Executive Office,Executive Assistant,Permanent,2020-04-10,,Active,3.5,56600
+1118,Aria Hernandez,F,1970-07-31,50,50+,Production,Production Technician,Contract Temp,2017-06-07,,Active,3.5,45900
+1119,Layla Khan,F,1974-07-28,46,30-49,Sales,Customer Service,Contract Temp,2019-05-19,,Active,2.7,28100
+1120,Abigail Ali,F,1999-11-24,21,<30,Human Resources,HR Personnel,Permanent,2020-07-27,,Active,3.9,44600
+1121,Ahmed Okafor,M,1988-02-02,32,30-49,Admin Offices,Administrative Assistant,Permanent,2020-07-08,2020-11-30,Terminated,3.4,41700
+1122,Theodore Martinez,M,1993-03-10,27,<30,Sales,Sales Representative,Contract Temp,2019-02-27,,Active,2.9,52300
+1123,Daniel King,M,1997-11-11,23,<30,Human Resources,HR Manager,Permanent,2019-06-08,,Active,3.6,90700
+1124,Adam Miller,M,1994-05-31,26,<30,Sales,Customer Service,Contract Temp,2018-02-19,,Active,3.8,43700
+1125,Henry Ali,M,1991-09-24,29,<30,IT/IS,IT Manager,Permanent,2019-01-27,,Active,3.3,93400
+1126,Grace Garcia,F,1992-03-14,28,<30,Sales,Sales Representative,Permanent,2017-06-01,,Active,3.4,53900
+1127,Mia Nguyen,F,1991-08-21,29,<30,Production,Production Technician,Contract Temp,2018-03-28,2019-02-25,Terminated,3.5,46400
+1128,Omar Hernandez,M,1991-01-09,29,<30,Sales,Customer Service,Contract Temp,2018-04-08,,Active,3.6,30300
+1129,Samuel Moore,M,1996-08-18,24,<30,Production,Production Technician,Contract Temp,2019-12-11,,Active,5.0,47200
+1130,Emma Brown,F,1974-03-01,46,30-49,Sales,Customer Service,Contract Temp,2018-05-26,2019-03-09,Terminated,3.6,41300
+1131,Theodore Costa,M,1968-01-27,52,50+,Software Engineering,Software Engineer,Contract Temp,2018-02-28,2018-11-21,Terminated,4.1,123200
+1132,Ethan Williams,M,1991-02-06,29,<30,Production,Quality Inspector,Permanent,2018-03-25,,Active,4.4,41800
+1133,Layla Clark,F,1988-02-16,32,30-49,Sales,Customer Service,Contract Temp,2017-08-14,2019-07-07,Terminated,3.8,44000
+1134,Hugo Ali,M,1959-06-11,61,50+,Sales,Sales Representative,Permanent,2017-02-08,,Active,3.6,55800
+1135,Noah Patel,M,1966-12-27,54,50+,Production,Quality Inspector,Contract Temp,2018-12-26,2020-07-12,Terminated,1.9,38200
+1136,Harper Perez,F,1964-11-09,56,50+,Production,Quality Inspector,Permanent,2018-03-28,,Active,3.5,47100
+1137,Maya Mensah,F,1977-11-30,43,30-49,Executive Office,Director,Contract Temp,2017-05-25,2020-06-03,Terminated,4.3,164200
+1138,Hannah Hernandez,F,1999-07-10,21,<30,Human Resources,HR Personnel,Permanent,2018-04-16,,Active,2.6,57500
+1139,Lucia Smith,F,1996-09-20,24,<30,Admin Offices,Accountant,Contract Temp,2018-06-15,,Active,3.6,74600
+1140,Evelyn Lewis,F,1993-03-23,27,<30,Production,Production Technician,Contract Temp,2017-05-24,2018-10-08,Terminated,4.9,49800
+1141,Leo Moore,M,1975-07-08,45,30-49,Sales,Customer Service,Contract Temp,2018-02-04,,Active,3.6,32800
+1142,Omar Taylor,M,1996-10-11,24,<30,IT/IS,IT Manager,Permanent,2019-10-15,,Active,2.2,120900
+1143,Kofi Rodriguez,M,1985-05-03,35,30-49,Sales,Marketing Manager,Permanent,2017-04-20,2018-05-07,Terminated,4.3,104800
+1144,Ahmed Rossi,M,1987-01-09,33,30-49,IT/IS,IT Manager,Permanent,2020-12-07,,Active,2.3,114900
+1145,Omar Lee,M,1999-10-26,21,<30,Sales,Marketing Specialist,Contract Temp,2020-04-26,2020-10-10,Terminated,3.2,53700
+1146,Abigail Moore,F,1998-12-11,22,<30,Sales,Sales Representative,Contract Temp,2018-11-12,2020-07-05,Terminated,3.2,62500
+1147,Henry Perez,M,1958-11-13,62,50+,Production,Production Technician,Contract Temp,2017-07-16,,Active,3.2,35900
+1148,Ethan Moore,M,1993-10-12,27,<30,Sales,Customer Service,Permanent,2018-07-19,,Active,5.0,31900
+1149,Daniel Young,M,1986-12-05,34,30-49,Sales,Marketing Specialist,Contract Temp,2019-05-29,2019-08-11,Terminated,3.7,63600
+1150,Oliver Lee,M,1992-04-23,28,<30,Sales,Sales Representative,Contract Temp,2019-07-14,,Active,3.3,59200
+1151,David Khan,M,1982-10-24,38,30-49,Sales,Customer Service,Permanent,2019-03-15,2019-05-24,Terminated,2.0,37800
+1152,Amelia Mensah,F,1968-10-28,52,50+,Admin Offices,Administrative Assistant,Contract Temp,2018-02-16,2018-09-03,Terminated,3.6,44000
+1153,Elijah Lopez,M,1994-03-19,26,<30,Sales,Sales Representative,Permanent,2018-05-02,2020-07-27,Terminated,4.3,43600
+1154,Olivia Ali,F,1967-07-12,53,50+,Executive Office,Director,Contract Temp,2017-05-19,2017-10-16,Terminated,4.2,128000
+1155,Leo Brown,M,1990-10-10,30,30-49,Sales,Marketing Specialist,Permanent,2019-10-29,2020-09-24,Terminated,3.6,67100
+1156,Zoe Jackson,F,1960-07-09,60,50+,Sales,Customer Service,Contract Temp,2017-04-23,,Active,2.6,35600
+1157,Evelyn Miller,F,1962-06-20,58,50+,Production,Production Manager,Permanent,2019-09-15,,Active,3.5,98900
+1158,Jack Miller,M,1994-09-09,26,<30,Sales,Customer Service,Contract Temp,2019-10-13,2020-03-21,Terminated,4.6,42300
+1159,Mateo Lewis,M,1972-11-08,48,30-49,Production,Quality Inspector,Permanent,2017-05-01,2020-11-01,Terminated,3.2,50500
+1160,Lucas Okafor,M,1986-03-21,34,30-49,Sales,Sales Manager,Permanent,2018-03-17,,Active,3.1,111800
+1161,Lucas Ali,M,1991-07-27,29,<30,Executive Office,Director,Contract Temp,2017-02-10,,Active,4.2,153300
+1162,Daniel Clark,M,1969-04-30,51,50+,Sales,Customer Service,Permanent,2019-04-14,2020-05-31,Terminated,2.9,30300
+1163,Omar Walker,M,1963-10-02,57,50+,IT/IS,IT Support,Permanent,2017-09-11,,Active,2.9,43500
+1164,Noah Moore,M,1958-05-01,62,50+,Sales,Marketing Specialist,Contract Temp,2020-06-12,,Active,2.7,50600
+1165,Ahmed King,M,1997-12-17,23,<30,Sales,Customer Service,Permanent,2017-06-10,,Active,3.3,40900
+1166,Ethan Lee,M,1996-12-05,24,<30,Human Resources,HR Manager,Permanent,2020-06-21,,Active,4.5,97800
+1167,Victor Thompson,M,1995-02-13,25,<30,Human Resources,HR Personnel,Contract Temp,2019-06-29,,Active,2.9,56200
+1168,Chloe Walker,F,1976-06-24,44,30-49,Production,Quality Inspector,Contract Temp,2018-01-27,2019-05-15,Terminated,2.9,45400
+1169,Grace Mensah,F,1994-12-18,26,<30,Production,Production Technician,Permanent,2019-07-23,,Active,2.5,35300
+1170,Ava Brown,F,1995-05-14,25,<30,IT/IS,Business Analyst,Contract Temp,2019-06-05,2019-11-23,Terminated,3.3,72100
+1171,Ethan King,M,1981-12-23,39,30-49,Sales,Marketing Manager,Permanent,2020-10-07,,Active,3.4,102100
+1172,Oliver Rossi,M,1977-03-13,43,30-49,Sales,Customer Service,Contract Temp,2017-02-26,,Active,3.3,38700
+1173,Hannah Wilson,F,1995-05-31,25,<30,Admin Offices,Administrative Assistant,Permanent,2018-04-30,2019-06-26,Terminated,3.6,35000
+1174,Aisha Rossi,F,1999-07-02,21,<30,Sales,Customer Service,Contract Temp,2017-04-02,,Active,3.6,42400
+1175,Adam Patel,M,1995-03-23,25,<30,Sales,Marketing Manager,Contract Temp,2018-05-12,,Active,3.8,92500
+1176,Amelia Lewis,F,1995-08-01,25,<30,Human Resources,HR Personnel,Contract Temp,2017-09-07,,Active,4.2,61800
+1177,Benjamin Lewis,M,1984-04-27,36,30-49,Production,Quality Inspector,Contract Temp,2018-02-09,2019-09-17,Terminated,2.1,53700
+1178,Theodore Thompson,M,1976-12-08,44,30-49,Sales,Customer Service,Contract Temp,2018-03-16,,Active,3.0,33200
+1179,Adam Jackson,M,1982-12-26,38,30-49,Sales,Customer Service,Contract Temp,2018-06-10,2019-03-08,Terminated,3.4,41600
+1180,Henry Johnson,M,1997-04-28,23,<30,Sales,Customer Service,Permanent,2018-12-17,,Active,3.9,37500
+1181,Samuel Harris,M,1995-08-21,25,<30,Production,Production Technician,Permanent,2019-03-05,,Active,3.4,45500
+1182,Evelyn Moore,F,1992-04-30,28,<30,Sales,Customer Service,Contract Temp,2019-10-22,,Active,3.6,31200
+1183,Carlos Ali,M,1998-06-12,22,<30,Admin Offices,Accountant,Contract Temp,2018-07-14,,Active,2.1,69000
+1184,Ethan Davis,M,1957-01-08,63,50+,IT/IS,BI Consultant,Contract Temp,2018-12-26,,Active,3.8,70300
+1185,Raj Silva,M,1999-04-11,21,<30,Sales,Customer Service,Permanent,2020-04-03,,Active,4.1,28900
+1186,Leo Patel,M,1999-01-08,21,<30,Sales,Customer Service,Permanent,2017-12-03,,Active,4.3,30600
+1187,Omar Martinez,M,1993-06-12,27,<30,Human Resources,HR Manager,Contract Temp,2017-07-09,,Active,2.9,72200
+1188,Zoe Silva,F,1961-08-05,59,50+,Sales,Customer Service,Contract Temp,2017-06-14,2020-05-02,Terminated,3.7,31000
+1189,Benjamin Thompson,M,1988-10-22,32,30-49,Sales,Customer Service,Permanent,2019-11-26,,Active,3.8,31400
+1190,Ava Young,F,1997-11-15,23,<30,Executive Office,Director,Contract Temp,2018-08-29,,Active,2.6,177200
+1191,Lucas Costa,M,1988-06-23,32,30-49,Production,Production Technician,Permanent,2019-06-30,2020-05-29,Terminated,4.6,36000
+1192,Noah Jones,M,1993-05-09,27,<30,Software Engineering,Senior Software Engineer,Contract Temp,2019-09-25,,Active,3.0,115800
+1193,Ella Thompson,F,1963-08-24,57,50+,Sales,Marketing Specialist,Contract Temp,2017-04-29,,Active,2.9,64400
+1194,William Young,M,1992-08-14,28,<30,Human Resources,HR Manager,Contract Temp,2020-07-09,2020-12-10,Terminated,4.4,84300
+1195,Aria Martinez,F,1976-07-28,44,30-49,Sales,Customer Service,Contract Temp,2019-08-09,,Active,3.4,31800
+1196,Elijah Moore,M,1992-07-26,28,<30,Production,Production Technician,Permanent,2017-06-16,,Active,3.3,46800
+1197,Omar Rossi,M,1997-07-09,23,<30,Sales,Customer Service,Contract Temp,2018-12-04,,Active,3.5,43700
+1198,Samuel Smith,M,1970-03-13,50,50+,IT/IS,IT Manager,Permanent,2017-12-14,,Active,3.4,124000
+1199,Adam Davis,M,1963-07-20,57,50+,Production,Quality Inspector,Contract Temp,2017-11-27,2018-10-02,Terminated,4.0,52100
+1200,Jack Lewis,M,1969-07-28,51,50+,Sales,Customer Service,Permanent,2017-01-23,,Active,3.4,40600
+1201,Olivia Young,F,1976-09-23,44,30-49,Sales,Customer Service,Permanent,2020-09-15,,Active,2.3,36000
+1202,Chloe Thompson,F,1996-04-23,24,<30,IT/IS,IT Support,Contract Temp,2018-09-21,,Active,2.9,56700
+1203,Theodore Mensah,M,1972-03-04,48,30-49,Sales,Customer Service,Contract Temp,2018-01-09,,Active,2.4,35900
+1204,Sara Perez,F,1968-09-24,52,50+,Production,Production Manager,Contract Temp,2019-08-05,,Active,2.7,100800
+1205,Abigail Davis,F,1995-11-07,25,<30,IT/IS,IT Manager,Permanent,2018-08-28,,Active,2.9,111700
+1206,Sara Jones,F,1969-04-05,51,50+,Sales,Customer Service,Permanent,2020-06-23,,Active,2.7,44800
+1207,Ava Martin,F,1995-02-02,25,<30,Admin Offices,Administrative Assistant,Contract Temp,2019-07-17,,Active,3.0,36400
+1208,Daniel Okafor,M,1991-10-03,29,<30,Sales,Customer Service,Permanent,2018-04-24,,Active,3.8,33700
+1209,Fatima King,F,1987-07-09,33,30-49,Sales,Marketing Specialist,Permanent,2018-01-10,,Active,2.9,56200
+1210,Victor Hernandez,M,1997-08-26,23,<30,Production,Production Technician,Permanent,2020-10-19,,Active,3.2,47900
+1211,Harper Garcia,F,1993-02-18,27,<30,Human Resources,HR Personnel,Contract Temp,2019-09-09,2020-05-31,Terminated,3.5,55100
+1212,Lucas Martin,M,1998-02-21,22,<30,Sales,Customer Service,Contract Temp,2020-01-18,2020-08-21,Terminated,3.3,35000
+1213,Ethan Hernandez,M,1979-04-13,41,30-49,IT/IS,IT Manager,Permanent,2017-07-17,,Active,3.4,111500
+1214,Raj Okafor,M,1974-02-09,46,30-49,Sales,Customer Service,Contract Temp,2019-04-22,,Active,3.8,32200
+1215,Grace Wilson,F,1961-05-24,59,50+,Sales,Customer Service,Permanent,2018-05-03,,Active,3.2,34400
+1216,Ethan Rodriguez,M,1999-08-05,21,<30,IT/IS,BI Consultant,Contract Temp,2017-11-06,,Active,3.1,80500
+1217,Benjamin Kim,M,1994-06-03,26,<30,IT/IS,BI Consultant,Contract Temp,2018-10-04,,Active,2.4,88500
+1218,Benjamin Smith,M,1983-11-26,37,30-49,Human Resources,HR Personnel,Contract Temp,2019-11-01,2020-12-10,Terminated,4.4,56800
+1219,Maya Perez,F,1984-08-18,36,30-49,Sales,Customer Service,Permanent,2017-04-14,2020-03-08,Terminated,3.2,44700
+1220,Olivia Thomas,F,1985-06-12,35,30-49,Sales,Customer Service,Permanent,2018-09-27,,Active,3.9,30500
+1221,Sophia Ali,F,1975-02-07,45,30-49,Sales,Customer Service,Contract Temp,2019-10-17,2020-04-22,Terminated,3.5,35700
+1222,Chloe Wilson,F,1986-04-17,34,30-49,Human Resources,HR Manager,Contract Temp,2017-11-04,,Active,2.8,99300
+1223,Isabella Williams,F,1999-10-15,21,<30,Sales,Customer Service,Permanent,2018-06-23,,Active,4.7,32500
+1224,Noah Brown,M,1994-09-24,26,<30,Sales,Customer Service,Permanent,2018-07-03,,Active,4.0,43800
+1225,Lucia Mensah,F,1999-09-23,21,<30,Admin Offices,Office Manager,Permanent,2017-07-03,,Active,3.6,72600
+1226,Mia Jackson,F,1998-11-11,22,<30,Sales,Customer Service,Permanent,2020-11-09,,Active,4.0,42500
+1227,Lily Costa,F,1965-12-23,55,50+,Sales,Customer Service,Contract Temp,2019-05-23,2020-01-12,Terminated,3.3,33100
+1228,Emma Moore,F,1991-05-24,29,<30,Sales,Marketing Specialist,Permanent,2017-03-14,,Active,4.1,62000
+1229,Mia Perez,F,1997-09-04,23,<30,Admin Offices,Administrative Assistant,Contract Temp,2020-06-17,,Active,3.7,36600
+1230,Evelyn Wilson,F,1967-09-19,53,50+,Production,Production Technician,Permanent,2020-05-26,,Active,3.1,38500
+1231,Olivia White,F,1963-06-06,57,50+,IT/IS,BI Consultant,Contract Temp,2017-02-06,2020-06-13,Terminated,3.7,92000
+1232,Layla Johnson,F,1991-12-14,29,<30,Sales,Customer Service,Permanent,2019-05-06,,Active,2.7,30100
+1233,Raj King,M,1995-11-27,25,<30,Sales,Marketing Specialist,Contract Temp,2017-03-29,,Active,3.6,65200
+1234,James Young,M,1988-06-27,32,30-49,Sales,Customer Service,Permanent,2020-07-01,2020-11-13,Terminated,2.8,44900
+1235,Elijah Jones,M,1961-07-09,59,50+,Sales,Customer Service,Permanent,2019-05-05,2020-04-17,Terminated,3.4,31000
+1236,Zoe Anderson,F,1960-01-06,60,50+,Production,Production Manager,Permanent,2019-06-14,,Active,4.0,82900
+1237,Liam Rossi,M,1995-02-09,25,<30,Sales,Customer Service,Permanent,2017-04-05,,Active,2.2,32700
+1238,Emma Thomas,F,1994-04-12,26,<30,Sales,Customer Service,Contract Temp,2020-10-27,,Active,2.7,34400
+1239,Evelyn Anderson,F,1995-04-30,25,<30,Sales,Marketing Specialist,Permanent,2017-06-02,,Active,3.9,45600
+1240,Isabella Lopez,F,1993-10-04,27,<30,IT/IS,Business Analyst,Contract Temp,2017-03-24,,Active,4.0,86000
+1241,Chloe Nguyen,F,1998-07-14,22,<30,Production,Production Technician,Permanent,2017-01-17,,Active,3.2,45900
+1242,Maya King,F,1963-11-05,57,50+,Admin Offices,Office Manager,Permanent,2019-01-25,,Active,3.6,70900
+1243,Mateo Patel,M,1975-06-29,45,30-49,IT/IS,Business Analyst,Contract Temp,2017-02-14,2020-02-19,Terminated,3.9,86000
+1244,Lucia Jackson,F,1997-10-09,23,<30,Sales,Customer Service,Permanent,2020-02-04,2020-12-12,Terminated,2.4,39200
+1245,Liam Walker,M,1999-10-09,21,<30,Production,Production Technician,Permanent,2019-02-18,,Active,3.3,42800
+1246,Benjamin Brown,M,1963-11-07,57,50+,Human Resources,HR Personnel,Contract Temp,2017-07-09,2020-07-11,Terminated,3.8,49100
+1247,Hannah Jackson,F,1997-11-07,23,<30,Sales,Customer Service,Contract Temp,2017-01-16,,Active,3.7,34700
+1248,Olivia Silva,F,1988-11-30,32,30-49,Sales,Sales Manager,Contract Temp,2017-06-05,,Active,3.7,111300
+1249,Hugo Anderson,M,1994-06-20,26,<30,Human Resources,HR Personnel,Permanent,2018-06-05,,Active,3.7,49200
+1250,Abigail Perez,F,1974-08-11,46,30-49,Executive Office,Executive Assistant,Permanent,2019-04-04,,Active,3.6,55000
+1251,Samuel Patel,M,1983-01-03,37,30-49,Production,Production Technician,Contract Temp,2017-07-26,,Active,3.7,49500

@@ -1,0 +1,12 @@
+{
+  "name": "HR Theme",
+  "dataColors": ["#3B5B92", "#C75B8E", "#6E78B8", "#4A90C2", "#8E5A9B", "#9DB4D9", "#E39AB9", "#2E3F6B"],
+  "foreground": "#2E3F6B",
+  "background": "#FFFFFF",
+  "tableAccent": "#3B5B92",
+  "textClasses": {
+    "callout": {"fontSize": 28, "fontFace": "Segoe UI Semibold", "color": "#2E3F6B"},
+    "title": {"fontSize": 14, "fontFace": "Segoe UI Semibold", "color": "#2E3F6B"},
+    "label": {"fontSize": 10, "fontFace": "Segoe UI", "color": "#5A6482"}
+  }
+}
